@@ -1,152 +1,69 @@
 <!DOCTYPE html>
-<html lang="az" class="scroll-smooth">
-<head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>DENTISSIMO — Stomatoloji Klinika & Medical Tourism | Bakı</title>
-  <meta name="description" content="DENTISSIMO Stomatoloji Klinika — Bakıda estetik stomatologiya, E-max vinirlər, implantologiya və tibbi turizm mərkəzi. Ünvan: İ. Qutqaşınlı 50." />
-
-  <!-- Tailwind CSS -->
-  <script src="https://cdn.tailwindcss.com"></script>
-
-  <!-- Google Fonts: Cormorant Garamond (Luxury Serif) + Plus Jakarta Sans & Inter -->
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;0,700;1,600&family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
-
-  <script>
-    tailwind.config = {
-      theme: {
-        extend: {
-          fontFamily: {
-            sans: ['Inter', 'sans-serif'],
-            display: ['Plus Jakarta Sans', 'Inter', 'sans-serif'],
-            serif: ['Cormorant Garamond', 'serif'],
-          },
-          colors: {
-            noir: {
-              950: '#0A0806',
-              900: '#110D0A',
-              850: '#18130E',
-              800: '#211A14',
-              700: '#2E241C',
-            },
-            gold: {
-              200: '#F5E4A8',
-              300: '#EBD07A',
-              400: '#DFBC54',
-              500: '#D4AF37',
-              600: '#B58E22',
-              700: '#8F6D14',
-            },
-            ivory: '#FAF7F2'
-          },
-          boxShadow: {
-            'gold': '0 10px 35px -8px rgba(212, 175, 55, 0.32)',
-            'noir': '0 20px 50px -15px rgba(0, 0, 0, 0.75)',
-          }
-        }
-      }
-    }
-  </script>
-
-  <style>
-    ::-webkit-scrollbar { width: 8px; }
-    ::-webkit-scrollbar-track { background: #110D0A; }
-    ::-webkit-scrollbar-thumb { background: #3B2F24; border-radius: 9999px; }
-    ::-webkit-scrollbar-thumb:hover { background: #D4AF37; }
-
-    .gold-gradient-text {
-      background: linear-gradient(135deg, #F5E4A8 0%, #D4AF37 50%, #B58E22 100%);
-      -webkit-background-clip: text;
-      -webkit-text-fill-color: transparent;
-    }
-
-    .gold-btn {
-      background: linear-gradient(135deg, #E5C158 0%, #D4AF37 50%, #B58E22 100%);
-      color: #110D0A;
-    }
-    .gold-btn:hover {
-      background: linear-gradient(135deg, #F0D278 0%, #DFBC54 50%, #C59B27 100%);
-    }
-
-    .luxury-bg {
-      background-color: #110D0A;
-      background-image:
-        radial-gradient(at 80% 10%, rgba(212, 175, 55, 0.14) 0px, transparent 50%),
-        radial-gradient(at 15% 85%, rgba(181, 142, 34, 0.09) 0px, transparent 50%);
-    }
-
-    .ba-slider-container {
-      user-select: none;
-      -webkit-user-select: none;
-      touch-action: pan-y;
-    }
-
-    /* Simulated Clinical Before Filter vs Bright Aesthetic After Filter */
-    .filter-before {
-      filter: sepia(0.32) saturate(1.18) brightness(0.84) contrast(0.95);
-    }
-    .filter-after {
-      filter: brightness(1.07) contrast(1.06) saturate(0.92);
-    }
-
-    @keyframes pulseRing {
-      0% { transform: scale(0.95); opacity: 0.7; }
-      70% { transform: scale(1.25); opacity: 0; }
-      100% { transform: scale(1.25); opacity: 0; }
-    }
-    .pulse-ring::before {
-      content: '';
-      position: absolute;
-      inset: -4px;
-      border-radius: 9999px;
-      border: 2px solid #D4AF37;
-      animation: pulseRing 2.2s infinite;
-    }
-
-    @keyframes slowKenBurns {
-      0% { transform: scale(1) translate(0, 0); }
-      50% { transform: scale(1.08) translate(-1%, -1%); }
-      100% { transform: scale(1) translate(0, 0); }
-    }
-    .animate-reel {
-      animation: slowKenBurns 12s ease-in-out infinite;
-    }
-  </style>
-</head>
-<body class="bg-noir-900 text-ivory antialiased selection:bg-gold-500 selection:text-noir-950 pb-20 md:pb-0">
-
-  <!-- TOP LUXURY BAR -->
-  <div class="bg-noir-950 border-b border-gold-500/15 text-xs py-2.5 hidden sm:block">
-    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex justify-between items-center text-stone-300">
-      <div class="flex items-center space-x-6">
-        <span class="flex items-center gap-1.5">
-          <span class="text-gold-400">📍</span>
-          <span data-i18n="top_address">Bakı ş., İsmayıl Qutqaşınlı küç. 50</span>
-        </span>
-        <span class="flex items-center gap-1.5">
-          <span class="text-gold-400">✈</span>
-          <span data-i18n="top_tourism">Medical Tourism & VIP Transfer</span>
-        </span>
-      </div>
-      <div class="flex items-center space-x-5">
-        <a href="https://instagram.com/dentissimo_klinika" target="_blank" rel="noopener" class="hover:text-gold-400 transition">@dentissimo_klinika</a>
-        <a href="tel:+994557121216" class="font-semibold text-gold-300 hover:text-gold-200 transition">+994 55 712 12 16</a>
-        <a href="tel:+994505222251" class="font-semibold text-gold-300 hover:text-gold-200 transition">+994 50 522 22 51</a>
-      </div>
-    </div>
-  </div>
-
-  <!-- STICKY NAVIGATION HEADER -->
-  <header class="sticky top-0 z-40 bg-noir-900/90 backdrop-blur-md border-b border-gold-500/20">
-    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-      <div class="flex justify-between items-center py-3.5">
-
-        <!-- Custom Brand Emblem (Matches Dentissimo Dark & Gold Tooth/A Logo) -->
-        <a href="#" class="flex items-center gap-3.5 group">
-          <div class="w-12 h-12 rounded-full bg-gradient-to-b from-noir-800 to-noir-950 border-2 border-gold-500 shadow-gold flex items-center justify-center shrink-0 group-hover:scale-105 transition-transform">
-            <svg class="w-8 h-8" viewBox="0 0 64 64" fill="none">
+<html lang="az"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>DENTISSIMO — Stomatoloji Klinika | Bakı</title>
+<meta name="description" content="DENTISSIMO Stomatoloji Klinika — Bakıda estetik stomatologiya, implantologiya və tibbi turizm. İ. Qutqaşınlı 50.">
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@800&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#17130e;--mut:#6b6259;--line:#e8e1d6;--bg:#fff;--soft:#f8f5f0;--gold:#a67f1f;--gold2:#d4af37;--dark:#110d0a}
+*{box-sizing:border-box;margin:0;padding:0}html{scroll-behavior:smooth}section[id]{scroll-margin-top:76px}
+body{font:16px/1.65 Manrope,system-ui,sans-serif;color:var(--ink);background:var(--bg)}
+img{display:block;max-width:100%}a{color:inherit;text-decoration:none}button,input,select{font:inherit;color:inherit}button{cursor:pointer;background:none;border:0}
+:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
+.wrap{max-width:1160px;margin:auto;padding:0 20px}
+h1,h2,h3{overflow-wrap:anywhere;line-height:1.2;letter-spacing:-.02em}h1{font-size:clamp(32px,4.6vw,54px);font-weight:700}h2{font-size:clamp(26px,3.2vw,38px);font-weight:700}h3{font-size:18px;font-weight:700}
+.eyebrow{font-size:12px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--gold);margin-bottom:10px}
+.muted{color:var(--mut)}.sec{padding:88px 0}.soft{background:var(--soft)}
+.head{display:flex;justify-content:space-between;align-items:end;gap:24px;flex-wrap:wrap;margin-bottom:40px}.head>p{max-width:420px}
+.btn{display:inline-flex;justify-content:center;align-items:center;gap:8px;padding:13px 24px;border-radius:8px;font-weight:700;font-size:14px;border:1px solid var(--ink);background:var(--ink);color:#fff;transition:.2s}
+.btn:hover{background:#3a2f22}.btn.gold{background:var(--gold2);border-color:var(--gold2);color:var(--dark)}.btn.gold:hover{background:#e2c158}
+.btn.line{background:transparent;color:var(--ink);border-color:var(--line)}.btn.line:hover{border-color:var(--ink)}.btn.sm{padding:9px 16px;font-size:13px}.btn.full{width:100%}
+header{position:sticky;top:0;z-index:40;background:var(--dark);color:#faf7f2}
+.nav{display:flex;align-items:center;justify-content:space-between;height:76px;gap:16px}
+.brand{display:flex;align-items:center;gap:12px}
+.emblem{width:48px;height:48px;border-radius:50%;background:linear-gradient(#211a14,#0a0806);border:2px solid #d4af37;box-shadow:0 10px 35px -8px rgba(212,175,55,.32);display:flex;align-items:center;justify-content:center;flex:none}
+.emblem-svg{width:32px;height:32px}
+.word{display:block;font:800 19px/1 "Plus Jakarta Sans",sans-serif;letter-spacing:.05em;background:linear-gradient(135deg,#f5e4a8,#d4af37 50%,#b58e22);-webkit-background-clip:text;background-clip:text;color:transparent}
+.sub{display:block;font-size:9px;font-weight:600;letter-spacing:.2em;color:#cfb86f;margin-top:5px}
+.links{display:flex;gap:26px;font-size:14px;color:#d6cec3}.links a:hover{color:var(--gold2)}
+.tools{display:flex;gap:10px;align-items:center}.langs{display:flex;border:1px solid #3b2f24;border-radius:8px;padding:2px}
+.langs button{color:#b5aca1;font-size:12px;font-weight:700;padding:4px 8px;border-radius:6px}.langs button.on{background:#faf7f2;color:var(--dark)}
+.burger{display:none;color:#faf7f2;font-size:24px}#mobile-menu{display:none;padding:8px 20px 20px;border-top:1px solid #2e241c}#mobile-menu.open{display:grid}#mobile-menu a{padding:11px 0}
+.hero{background:var(--soft);padding:72px 0}.cols{display:grid;grid-template-columns:1.1fr .9fr;gap:56px;align-items:center}
+.hero p{font-size:18px;margin:22px 0 30px;max-width:560px}.actions{display:flex;gap:12px;flex-wrap:wrap}
+.photo{border-radius:16px;overflow:hidden;background:#e9e2d6;aspect-ratio:5/5}.photo img{width:100%;height:100%;object-fit:cover}
+.stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));border-bottom:1px solid var(--line)}.stats div{overflow-wrap:anywhere;padding:28px 6px;text-align:center}.stats div+div{border-left:1px solid var(--line)}.stats b{display:block;font-size:32px;color:var(--gold)}.stats span{font-size:13px;color:var(--mut)}
+.tabs{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:20px}.tabs button{border:1px solid var(--line);border-radius:99px;padding:8px 18px;font-size:14px;font-weight:600}.tabs button.on{background:var(--ink);border-color:var(--ink);color:#fff}
+.row{display:grid;grid-template-columns:1fr 150px auto;gap:24px;align-items:center;padding:24px 0;border-bottom:1px solid var(--line)}.row p{font-size:14px;color:var(--mut);max-width:620px;margin-top:4px}.price{font-weight:700;color:var(--gold);white-space:nowrap}
+.cases{display:grid;gap:10px}.case{text-align:left;padding:18px;border:1px solid var(--line);border-radius:10px;background:#fff}.case.on{border-color:var(--gold);box-shadow:inset 3px 0 var(--gold)}.case b{display:block;font-size:15px}.case span{font-size:13px;color:var(--mut)}
+#ba{position:relative;aspect-ratio:4/3;border-radius:16px;overflow:hidden;background:#ddd4c6;user-select:none;touch-action:pan-y;cursor:ew-resize}
+#ba img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;pointer-events:none}#ba-b{clip-path:inset(0 50% 0 0);filter:sepia(.32) brightness(.84)}
+#ba-h{position:absolute;top:0;bottom:0;left:50%;width:2px;background:#fff;pointer-events:none}#ba-h:after{content:"⇄";position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);width:42px;height:42px;border-radius:50%;background:#fff;display:grid;place-items:center;color:var(--ink)}
+.tag{position:absolute;top:12px;background:rgba(17,13,10,.82);color:#fff;font-size:11px;font-weight:700;padding:4px 10px;border-radius:6px}
+#ba-range{width:100%;margin-top:10px;accent-color:var(--gold)}.note{font-size:12px;color:var(--mut);margin-top:6px}
+.grid{display:grid;gap:22px}.g3{grid-template-columns:repeat(3,1fr)}.g4{grid-template-columns:repeat(4,1fr)}
+.card{background:#fff;color:var(--ink);border:1px solid var(--line);border-radius:12px;overflow:hidden;display:flex;flex-direction:column;text-align:left}
+.pic{position:relative;aspect-ratio:4/3;background:#e9e2d6;overflow:hidden}.pic img{width:100%;height:100%;object-fit:cover}.g4 .pic{aspect-ratio:4/5}.g4 img{object-position:top}
+.body{padding:20px;display:flex;flex-direction:column;gap:7px;flex:1}.body p,.body small{font-size:13px;color:var(--mut)}.body .push{margin-top:auto;padding-top:10px}
+.play{position:absolute;inset:0;margin:auto;width:54px;height:54px;border-radius:50%;background:rgba(255,255,255,.92);display:grid;place-items:center}
+h3.subh{margin:64px 0 20px;font-size:22px}
+.dark{background:var(--dark);color:#faf7f2}.dark .muted,.dark p{color:#bdb4a8}.dark .eyebrow{color:var(--gold2)}
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:24px;margin-bottom:36px}.steps div{border-top:1px solid #4a3b2a;padding-top:20px}.steps b{color:var(--gold2);display:block;margin-bottom:10px}.steps p{font-size:14px;margin-top:8px}
+.contact{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:start}
+.info{display:grid;grid-template-columns:1fr 1fr;gap:1px;background:var(--line);border:1px solid var(--line);margin:24px 0;border-radius:10px;overflow:hidden}.info>*{background:#fff;padding:16px;font-size:14px;font-weight:700}.info small{display:block;color:var(--mut);font-weight:500}
+iframe{width:100%;height:260px;border:0;border-radius:10px}
+.panel{background:#fff;border:1px solid var(--line);border-radius:16px;padding:32px}
+form{display:grid;gap:14px;margin-top:20px}label{display:grid;gap:6px;font-size:13px;font-weight:700}input,select{width:100%;min-width:0;padding:12px;border:1px solid var(--line);border-radius:8px;background:#fff;font-weight:500;font-size:15px}.two{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.ok{margin-top:18px;padding:18px;background:#eef7f0;border-radius:10px;font-size:14px;display:grid;gap:10px}[hidden]{display:none!important}
+footer{background:var(--dark);color:#bdb4a8;font-size:13px;padding:36px 0}.foot{display:flex;justify-content:space-between;align-items:center;gap:20px;flex-wrap:wrap}
+dialog{margin:auto;width:min(580px,calc(100% - 24px));max-height:92vh;border:0;border-radius:16px;padding:28px;color:var(--ink)}dialog::backdrop{background:rgba(0,0,0,.65)}.x{float:right;font-size:20px;padding:0 6px}dialog .pic{margin:16px 0;border-radius:10px}#bm-body p{margin-top:12px}
+.mbar{display:none}
+@media(max-width:1080px){.links,header .tools>.btn{display:none}.burger{display:block}}
+@media(min-width:1081px){#mobile-menu{display:none!important}}
+@media(max-width:900px){.cols,.contact{grid-template-columns:1fr;gap:32px}.contact>*{min-width:0}.g3,.g4,.steps{grid-template-columns:1fr 1fr}.sec{padding:60px 0}}
+@media(max-width:340px){header .brand .sub{display:none}.langs button{padding:4px 5px}}
+@media(max-width:600px){.wrap{padding:0 16px}.g3,.steps,.info,.two{grid-template-columns:1fr}.g4{gap:12px}.g4 .body{padding:12px}.g4 .btn{padding:9px 6px}.row{grid-template-columns:1fr auto;gap:12px}.row>div{grid-column:1/-1}.hero{padding:44px 0}.stats b{font-size:24px}.panel{padding:20px}.brand{gap:8px}.emblem{width:42px;height:42px}.word{font-size:15px}.sub{font-size:7px;letter-spacing:.1em;max-width:110px;line-height:1.4}body{padding-bottom:68px}.mbar{display:grid;grid-template-columns:1fr 1fr 1.3fr;gap:8px;position:fixed;bottom:0;left:0;right:0;padding:10px;background:#fff;border-top:1px solid var(--line);z-index:30}.mbar .btn{padding:11px 4px;font-size:13px}}
+</style></head><body>
+<header><div class="wrap nav"><a href="#" class="brand"><div class="emblem"><svg class="emblem-svg" viewBox="0 0 64 64" fill="none">
               <defs>
                 <linearGradient id="dentGold" x1="10" y1="8" x2="54" y2="56" gradientUnits="userSpaceOnUse">
                   <stop offset="0%" stop-color="#F5E4A8"/>
@@ -158,645 +75,41 @@
               <path d="M21 13C15.5 13 12 17.5 12 23C12 29.5 15 35.5 16.5 43C17.5 48 19.5 52 22.5 52C25.5 52 27 46 29 41C30.2 38 31.2 37 32 37C32.8 37 33.8 38 35 41C37 46 38.5 52 41.5 52C44.5 52 46.5 48 47.5 43C49 35.5 52 29.5 52 23C52 17.5 48.5 13 43 13C39 13 36 15 33.5 16.2C32.5 16.7 31.5 16.7 30.5 16.2C28 15 25 13 21 13Z" stroke="url(#dentGold)" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
               <!-- Integrated Calligraphic 'A' Monogram Inside Tooth -->
               <path d="M32 20L24 38M32 20L40 38M25 32.5C29 31 35 30 41 31.5" stroke="url(#dentGold)" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
-            </svg>
-          </div>
-          <div>
-            <span class="font-display font-extrabold text-lg sm:text-xl tracking-wider gold-gradient-text block leading-none">
-              DENTISSIMO
-            </span>
-            <span class="text-[10px] font-semibold text-gold-300/80 tracking-[0.22em] uppercase block mt-1" data-i18n="logo_sub">
-              STOMATOLOJİ KLİNİKA
-            </span>
-          </div>
-        </a>
-
-        <!-- Desktop Navigation -->
-        <nav class="hidden lg:flex items-center space-x-6 text-sm font-medium text-stone-300">
-          <a href="#services" class="hover:text-gold-400 transition" data-i18n="nav_services">Xidmətlər</a>
-          <a href="#results" class="hover:text-gold-400 transition" data-i18n="nav_results">Nəticələr & Video</a>
-          <a href="#doctors" class="hover:text-gold-400 transition" data-i18n="nav_doctors">Həkimlər</a>
-          <a href="#tourism" class="hover:text-gold-400 transition" data-i18n="nav_tourism">Tibbi Turizm</a>
-          <a href="#blog" class="hover:text-gold-400 transition" data-i18n="nav_blog">Bloq</a>
-          <a href="#contact" class="hover:text-gold-400 transition" data-i18n="nav_contact">Əlaqə</a>
-        </nav>
-
-        <!-- Language Switcher + Gold CTA -->
-        <div class="flex items-center gap-2.5 sm:gap-3">
-          <div class="inline-flex items-center bg-noir-800 p-1 rounded-xl border border-gold-500/25">
-            <button type="button" onclick="setLanguage('az')" data-lang-btn="az" class="lang-btn px-2.5 py-1 text-xs font-bold rounded-lg transition bg-gold-500 text-noir-950">AZ</button>
-            <button type="button" onclick="setLanguage('ru')" data-lang-btn="ru" class="lang-btn px-2.5 py-1 text-xs font-bold rounded-lg transition text-stone-400 hover:text-white">RU</button>
-            <button type="button" onclick="setLanguage('en')" data-lang-btn="en" class="lang-btn px-2.5 py-1 text-xs font-bold rounded-lg transition text-stone-400 hover:text-white">EN</button>
-          </div>
-
-          <button type="button" onclick="openBookingModal()" class="hidden sm:inline-flex items-center gap-2 gold-btn font-bold text-sm px-5 py-2.5 rounded-xl shadow-gold transition transform active:scale-95">
-            <span data-i18n="btn_book">Qəbula yazıl</span>
-          </button>
-
-          <button type="button" onclick="toggleMobileMenu()" class="lg:hidden p-2 rounded-xl text-gold-300 hover:bg-noir-800 transition" aria-label="Menu">
-            <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/></svg>
-          </button>
-        </div>
-      </div>
-    </div>
-
-    <!-- Mobile Dropdown -->
-    <div id="mobile-menu" class="hidden lg:hidden bg-noir-850 border-t border-gold-500/20 px-4 pt-3 pb-5 space-y-2">
-      <a href="#services" onclick="toggleMobileMenu()" class="block px-3 py-2.5 rounded-xl text-sm font-medium text-stone-200 hover:bg-noir-800 hover:text-gold-400" data-i18n="nav_services">Xidmətlər</a>
-      <a href="#results" onclick="toggleMobileMenu()" class="block px-3 py-2.5 rounded-xl text-sm font-medium text-stone-200 hover:bg-noir-800 hover:text-gold-400" data-i18n="nav_results">Nəticələr & Video</a>
-      <a href="#doctors" onclick="toggleMobileMenu()" class="block px-3 py-2.5 rounded-xl text-sm font-medium text-stone-200 hover:bg-noir-800 hover:text-gold-400" data-i18n="nav_doctors">Həkimlər</a>
-      <a href="#tourism" onclick="toggleMobileMenu()" class="block px-3 py-2.5 rounded-xl text-sm font-medium text-stone-200 hover:bg-noir-800 hover:text-gold-400" data-i18n="nav_tourism">Tibbi Turizm</a>
-      <a href="#blog" onclick="toggleMobileMenu()" class="block px-3 py-2.5 rounded-xl text-sm font-medium text-stone-200 hover:bg-noir-800 hover:text-gold-400" data-i18n="nav_blog">Bloq</a>
-      <a href="#contact" onclick="toggleMobileMenu()" class="block px-3 py-2.5 rounded-xl text-sm font-medium text-stone-200 hover:bg-noir-800 hover:text-gold-400" data-i18n="nav_contact">Əlaqə</a>
-    </div>
-  </header>
-
-  <!-- LUXURY HERO SECTION -->
-  <section class="luxury-bg relative overflow-hidden pt-10 pb-16 lg:pt-16 lg:pb-24 border-b border-gold-500/15">
-    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-      <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
-
-        <!-- Left Hero Copy -->
-        <div class="lg:col-span-7 space-y-6">
-          <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-noir-800 border border-gold-500/35 text-gold-300 text-xs sm:text-sm font-semibold">
-            <span class="w-2 h-2 rounded-full bg-gold-400 animate-pulse"></span>
-            <span data-i18n="hero_badge">Estetik Stomatologiya • İmplantologiya • Medical Tourism</span>
-          </div>
-
-          <h1 class="font-serif font-bold text-4xl sm:text-5xl lg:text-[58px] text-ivory leading-[1.1] tracking-tight" data-i18n="hero_title">
-            Qüsursuz Təbəssüm Sənəti və <span class="gold-gradient-text italic">Premium</span> Qayğı
-          </h1>
-
-          <p class="text-stone-300 text-base sm:text-lg leading-relaxed max-w-2xl" data-i18n="hero_subtitle">
-            DENTISSIMO klinikasında Avropa standartlı E-max vinirlər, ağrısız implantasiya və xarici pasiyentlər üçün VIP tibbi turizm xidmətləri ilə təbəssümünüzü yenidən kəşf edin.
-          </p>
-
-          <!-- Dual Action Buttons -->
-          <div class="flex flex-col sm:flex-row items-stretch sm:items-center gap-3.5 pt-2">
-            <button type="button" onclick="openBookingModal()" class="inline-flex justify-center items-center gap-2.5 gold-btn font-bold px-7 py-4 rounded-2xl shadow-gold transition transform hover:-translate-y-0.5 active:scale-95 text-base">
-              <span data-i18n="btn_book">Qəbula yazıl</span>
-              <span>→</span>
-            </button>
-
-            <a href="https://wa.me/994557121216?text=Salam!%20Dentissimo%20sayt%C4%B1ndan%20yaz%C4%B1ram.%20Konsultasiyaya%20yaz%C4%B1lmaq%20ist%C9%99yir%C9%99m." target="_blank" rel="noopener" class="inline-flex justify-center items-center gap-2.5 bg-noir-800 hover:bg-noir-700 text-ivory border border-gold-500/30 hover:border-gold-400 font-semibold px-6 py-4 rounded-2xl transition text-sm sm:text-base">
-              <span class="w-2.5 h-2.5 rounded-full bg-emerald-400"></span>
-              <span>WhatsApp: +994 55 712 12 16</span>
-            </a>
-          </div>
-
-          <!-- Stats Row -->
-          <div class="pt-6 grid grid-cols-3 gap-4 border-t border-gold-500/15 max-w-xl">
-            <div>
-              <div class="font-serif font-bold text-3xl sm:text-4xl gold-gradient-text">12+</div>
-              <div class="text-xs text-stone-400 mt-1" data-i18n="stat_1">İllik klinik təcrübə</div>
-            </div>
-            <div>
-              <div class="font-serif font-bold text-3xl sm:text-4xl gold-gradient-text">8,500+</div>
-              <div class="text-xs text-stone-400 mt-1" data-i18n="stat_2">Məmnun pasiyent</div>
-            </div>
-            <div>
-              <div class="font-serif font-bold text-3xl sm:text-4xl gold-gradient-text">18+</div>
-              <div class="text-xs text-stone-400 mt-1" data-i18n="stat_3">Ölkədən tibbi turistlər</div>
-            </div>
-          </div>
-        </div>
-
-        <!-- Right Visual Showcase Card -->
-        <div class="lg:col-span-5 relative">
-          <div class="relative rounded-3xl overflow-hidden border border-gold-500/30 shadow-noir bg-noir-800">
-            <img
-              src="https://images.unsplash.com/photo-1629909613654-28e377c37b09?auto=format&fit=crop&w=900&q=80"
-              onerror="this.src='https://placehold.co/800x920/18130E/D4AF37?text=DENTISSIMO+CLINIC'"
-              alt="Dentissimo Luxury Dental Clinic"
-              class="w-full h-[420px] sm:h-[470px] object-cover object-center opacity-90"
-            />
-            <div class="absolute inset-0 bg-gradient-to-t from-noir-950 via-noir-950/35 to-transparent"></div>
-
-            <!-- Top Floating Badge -->
-            <div class="absolute top-5 left-5 bg-noir-950/85 backdrop-blur-md border border-gold-500/35 px-4 py-2 rounded-2xl flex items-center gap-2.5">
-              <span class="text-gold-400 text-base">★ 5.0</span>
-              <span class="text-xs text-stone-300 font-medium">5,500+ Instagram Community</span>
-            </div>
-
-            <!-- Bottom Overlay Info -->
-            <div class="absolute bottom-5 left-5 right-5 bg-noir-900/90 backdrop-blur-md border border-gold-500/30 rounded-2xl p-4 sm:p-5">
-              <div class="flex items-center justify-between gap-3">
-                <div>
-                  <span class="text-[11px] uppercase tracking-widest text-gold-400 font-bold block" data-i18n="hero_card_tag">VIP Xidmət Paketi</span>
-                  <h3 class="font-serif font-bold text-xl text-ivory mt-0.5" data-i18n="hero_card_title">Hollywood Smile & 3D Dizayn</h3>
-                  <p class="text-xs text-stone-400 mt-1" data-i18n="hero_card_sub">İ. Qutqaşınlı 50 • Pulsuz ilkin 3D konsultasiya</p>
-                </div>
-                <button type="button" onclick="openBookingModal()" class="w-11 h-11 rounded-xl gold-btn flex items-center justify-center font-bold text-lg shrink-0 shadow-gold">
-                  ↗
-                </button>
-              </div>
-            </div>
-          </div>
-        </div>
-
-      </div>
-    </div>
-  </section>
-
-  <!-- RESULTS GALLERY: INTERACTIVE BEFORE/AFTER + PATIENT VIDEO REELS -->
-  <section id="results" class="py-16 sm:py-24 bg-noir-950 border-b border-gold-500/15">
-    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-
-      <!-- Section Heading -->
-      <div class="max-w-3xl mx-auto text-center mb-14">
-        <span class="text-xs font-bold uppercase tracking-[0.2em] text-gold-400 bg-noir-800 border border-gold-500/30 px-3.5 py-1.5 rounded-full" data-i18n="res_eyebrow">
-          Real Nəticələr • Foto və Video
-        </span>
-        <h2 class="font-serif font-bold text-3xl sm:text-5xl text-ivory mt-4 mb-3" data-i18n="res_title">
-          Pasiyentlərimizin Təbəssüm Hekayələri
-        </h2>
-        <p class="text-stone-400 text-sm sm:text-base" data-i18n="res_subtitle">
-          Müalicədən əvvəl və sonrakı foto nəticələri müqayisə edin, həmçinin pasiyentlərimizin real video rəylərini izləyin.
-        </p>
-      </div>
-
-      <!-- PART 1: INTERACTIVE PHOTO BEFORE / AFTER SLIDER -->
-      <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-center mb-20">
-        
-        <!-- Left Case Selector -->
-        <div class="lg:col-span-5 space-y-3.5">
-          <h3 class="font-serif font-bold text-2xl text-gold-300 mb-2" data-i18n="ba_heading">Foto Müqayisə (Əvvəl / Sonra)</h3>
-          <p class="text-xs sm:text-sm text-stone-400 mb-4" data-i18n="ba_hint">Slayderi sağa və sola sürüşdürərək fərqi aydın görün:</p>
-
-          <button type="button" onclick="selectBACase(0)" data-ba-btn="0" class="ba-case-btn w-full text-left p-4 rounded-2xl border-2 border-gold-500 bg-noir-800 transition flex items-center justify-between">
-            <div>
-              <div class="font-bold text-ivory text-sm sm:text-base" data-i18n="ba_c0_title">16 ədəd E-max Keramik Vinir (BL1)</div>
-              <div class="text-xs text-gold-300/80 mt-1" data-i18n="ba_c0_meta">Həkim: Dr. Rəşad Məmmədov • Müddət: 6 gün</div>
-            </div>
-            <span class="text-gold-400 font-bold">→</span>
-          </button>
-
-          <button type="button" onclick="selectBACase(1)" data-ba-btn="1" class="ba-case-btn w-full text-left p-4 rounded-2xl border border-gold-500/20 bg-noir-900 hover:border-gold-500/50 transition flex items-center justify-between">
-            <div>
-              <div class="font-bold text-ivory text-sm sm:text-base" data-i18n="ba_c1_title">All-on-4 İmplantasiya və Zirkon Körpü</div>
-              <div class="text-xs text-stone-400 mt-1" data-i18n="ba_c1_meta">Həkim: Dr. Tural Əliyev • Tibbi Turizm Pasiyenti</div>
-            </div>
-            <span class="text-stone-500 font-bold">→</span>
-          </button>
-
-          <button type="button" onclick="selectBACase(2)" data-ba-btn="2" class="ba-case-btn w-full text-left p-4 rounded-2xl border border-gold-500/20 bg-noir-900 hover:border-gold-500/50 transition flex items-center justify-between">
-            <div>
-              <div class="font-bold text-ivory text-sm sm:text-base" data-i18n="ba_c2_title">Lazer Ağartma + Estetik Bərpa</div>
-              <div class="text-xs text-stone-400 mt-1" data-i18n="ba_c2_meta">Həkim: Dr. Aynur Həsənova • 1 seans (50 dəq)</div>
-            </div>
-            <span class="text-stone-500 font-bold">→</span>
-          </button>
-        </div>
-
-        <!-- Right Interactive Photo Slider -->
-        <div class="lg:col-span-7">
-          <div id="ba-container" class="ba-slider-container relative w-full h-[330px] sm:h-[430px] rounded-3xl overflow-hidden border border-gold-500/35 shadow-noir cursor-ew-resize bg-noir-800">
-            
-            <!-- AFTER PHOTO (Base Layer) -->
-            <div class="absolute inset-0 w-full h-full">
-              <img
-                id="ba-after-img"
-                src="https://images.unsplash.com/photo-1606811841689-23dfddce3e95?auto=format&fit=crop&w=1100&q=85"
-                onerror="this.src='https://placehold.co/1000x600/211A14/D4AF37?text=AFTER+SMILE'"
-                alt="After Dental Treatment"
-                class="w-full h-full object-cover object-center filter-after"
-              />
-              <div class="absolute bottom-4 right-4 bg-noir-950/85 border border-gold-500/40 text-gold-300 text-xs px-3.5 py-1.5 rounded-xl backdrop-blur-md">
-                <span id="ba-after-note">Sonra: Təbii ağlıq və simmetrik E-max vinirlər</span>
-              </div>
-            </div>
-
-            <!-- BEFORE PHOTO (Clipped Overlay) -->
-            <div id="ba-before-layer" class="absolute inset-0 w-full h-full" style="clip-path: inset(0 50% 0 0);">
-              <img
-                id="ba-before-img"
-                src="https://images.unsplash.com/photo-1606811841689-23dfddce3e95?auto=format&fit=crop&w=1100&q=85"
-                onerror="this.src='https://placehold.co/1000x600/110D0A/A8A29E?text=BEFORE+SMILE'"
-                alt="Before Dental Treatment"
-                class="w-full h-full object-cover object-center filter-before"
-              />
-              <div class="absolute bottom-4 left-4 bg-noir-950/85 border border-stone-600 text-stone-300 text-xs px-3.5 py-1.5 rounded-xl backdrop-blur-md">
-                <span id="ba-before-note">Əvvəl: Emal rəng dəyişikliyi və aşınma</span>
-              </div>
-            </div>
-
-            <!-- Corner Labels -->
-            <span class="absolute top-4 left-4 z-20 bg-noir-950/85 text-stone-200 text-xs font-bold uppercase tracking-wider px-3 py-1.5 rounded-xl border border-white/15" data-i18n="ba_before_tag">ƏVVƏL</span>
-            <span class="absolute top-4 right-4 z-20 gold-btn text-xs font-extrabold uppercase tracking-wider px-3 py-1.5 rounded-xl shadow-md" data-i18n="ba_after_tag">SONRA</span>
-
-            <!-- Divider Handle -->
-            <div id="ba-handle" class="absolute top-0 bottom-0 z-30 w-0.5 bg-gold-400 shadow-[0_0_15px_rgba(212,175,55,0.9)] pointer-events-none" style="left: 50%;">
-              <div class="absolute top-1/2 -translate-y-1/2 -translate-x-1/2 w-11 h-11 rounded-full bg-noir-950 text-gold-400 border-2 border-gold-400 shadow-gold flex items-center justify-center font-bold text-sm">
-                ⇄
-              </div>
-            </div>
-          </div>
-        </div>
-      </div>
-
-      <!-- PART 2: PATIENT VIDEO REELS / TESTIMONIALS SHOWCASE -->
-      <div>
-        <div class="flex flex-col sm:flex-row sm:items-end justify-between mb-8 gap-4">
-          <div>
-            <span class="text-xs font-bold uppercase tracking-widest text-gold-400" data-i18n="video_eyebrow">Instagram Reels & Video Rəylər</span>
-            <h3 class="font-serif font-bold text-2xl sm:text-3xl text-ivory mt-1" data-i18n="video_title">
-              Pasiyentlərin Canlı Təəssüratları və Nəticə Videoları
-            </h3>
-          </div>
-          <a href="https://instagram.com/dentissimo_klinika" target="_blank" rel="noopener" class="text-xs sm:text-sm font-semibold text-gold-300 hover:text-gold-200 inline-flex items-center gap-1.5">
-            <span data-i18n="video_ig_link">Bütün videolar Instagram-da</span> ↗
-          </a>
-        </div>
-
-        <div id="video-reels-grid" class="grid grid-cols-1 sm:grid-cols-3 gap-6">
-          <!-- Rendered dynamically via JS -->
-        </div>
-      </div>
-
-    </div>
-  </section>
-
-  <!-- DOCTORS TEAM WITH REAL PORTRAITS -->
-  <section id="doctors" class="py-16 sm:py-24 bg-noir-900 border-b border-gold-500/15">
-    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-      <div class="max-w-3xl mx-auto text-center mb-14">
-        <span class="text-xs font-bold uppercase tracking-[0.2em] text-gold-400 bg-noir-800 border border-gold-500/30 px-3.5 py-1.5 rounded-full" data-i18n="doc_eyebrow">
-          Peşəkar Komandamız
-        </span>
-        <h2 class="font-serif font-bold text-3xl sm:text-5xl text-ivory mt-4 mb-3" data-i18n="doc_title">
-          Beynəlxalq Təcrübəli Həkimlərimiz
-        </h2>
-        <p class="text-stone-400 text-sm sm:text-base" data-i18n="doc_subtitle">
-          Hər bir pasiyent üçün konsilium yanaşması və Avropa protokolları əsasında fərdi müalicə.
-        </p>
-      </div>
-
-      <div id="doctors-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
-        <!-- Rendered dynamically via JS -->
-      </div>
-    </div>
-  </section>
-
-  <!-- SERVICES & TRANSPARENT PRICES (AZN) -->
-  <section id="services" class="py-16 sm:py-24 bg-noir-950 border-b border-gold-500/15">
-    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-      <div class="max-w-3xl mx-auto text-center mb-10">
-        <span class="text-xs font-bold uppercase tracking-[0.2em] text-gold-400 bg-noir-800 border border-gold-500/30 px-3.5 py-1.5 rounded-full" data-i18n="srv_eyebrow">
-          Xidmətlər və Qiymətlər
-        </span>
-        <h2 class="font-serif font-bold text-3xl sm:text-5xl text-ivory mt-4 mb-3" data-i18n="srv_title">
-          Klinik İstiqamətlər
-        </h2>
-        <p class="text-stone-400 text-sm sm:text-base" data-i18n="srv_subtitle">
-          Şəffaf qiymətlər və rəqəmsal dəqiqliklə icra olunan prosedurlar.
-        </p>
-      </div>
-
-      <!-- Filter Tabs -->
-      <div id="service-tabs" class="flex flex-wrap justify-center gap-2.5 mb-10"></div>
-
-      <!-- Services Cards -->
-      <div id="services-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6"></div>
-    </div>
-  </section>
-
-  <!-- MEDICAL TOURISM VIP SECTION (Highlighted in Dentissimo Bio) -->
-  <section id="tourism" class="py-16 sm:py-24 luxury-bg border-b border-gold-500/15">
-    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-      <div class="rounded-3xl bg-noir-850/90 border border-gold-500/30 p-7 sm:p-12 shadow-noir">
-        <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
-          <div class="lg:col-span-5 space-y-5">
-            <span class="inline-flex items-center gap-2 text-xs font-bold uppercase tracking-widest text-gold-400 bg-noir-950 border border-gold-500/30 px-3.5 py-1.5 rounded-full">
-              ✈ Medical Tourism Baku
-            </span>
-            <h2 class="font-serif font-bold text-3xl sm:text-4xl text-ivory leading-tight" data-i18n="tour_title">
-              Xaricdən Gələn Pasiyentlər Üçün Tam VIP Təşkilatçılıq
-            </h2>
-            <p class="text-stone-300 text-sm sm:text-base leading-relaxed" data-i18n="tour_desc">
-              Avropa, Rusiya, BƏƏ və digər ölkələrdən Bakıya gələn pasiyentlərimiz üçün 5–7 gün ərzində tam təbəssüm bərpası, hava limanı qarşılanması və otel yerləşdirilməsi təşkil edirik.
-            </p>
-            <div class="pt-2">
-              <a href="https://wa.me/994505222251?text=Hello%20Dentissimo!%20I%20am%20interested%20in%20Medical%20Tourism%20and%20online%20treatment%20plan." target="_blank" rel="noopener" class="inline-flex items-center gap-2 gold-btn font-bold px-6 py-3.5 rounded-xl shadow-gold text-sm transition">
-                <span data-i18n="tour_btn">Onlayn 3D Planlama İstə</span> ↗
-              </a>
-            </div>
-          </div>
-
-          <div class="lg:col-span-7 grid grid-cols-1 sm:grid-cols-2 gap-4">
-            <div class="p-5 rounded-2xl bg-noir-900 border border-gold-500/20">
-              <span class="font-serif font-bold text-2xl text-gold-400">01</span>
-              <h4 class="font-bold text-ivory text-base mt-2 mb-1" data-i18n="tour_s1_t">Onlayn Konsultasiya</h4>
-              <p class="text-xs text-stone-400 leading-relaxed" data-i18n="tour_s1_d">Rentgen/KT görüntülərinizi WhatsApp-a göndərin, 24 saat ərzində dəqiq müalicə planı və qiymət alın.</p>
-            </div>
-            <div class="p-5 rounded-2xl bg-noir-900 border border-gold-500/20">
-              <span class="font-serif font-bold text-2xl text-gold-400">02</span>
-              <h4 class="font-bold text-ivory text-base mt-2 mb-1" data-i18n="tour_s2_t">Hava Limanı Transferi və Otel</h4>
-              <p class="text-xs text-stone-400 leading-relaxed" data-i18n="tour_s2_d">Heydər Əliyev Hava Limanında VIP qarşılanma və klinikaya yaxın tərəfdaş otellərdə rezervasiya.</p>
-            </div>
-            <div class="p-5 rounded-2xl bg-noir-900 border border-gold-500/20">
-              <span class="font-serif font-bold text-2xl text-gold-400">03</span>
-              <h4 class="font-bold text-ivory text-base mt-2 mb-1" data-i18n="tour_s3_t">5–7 Günə Hazır Təbəssüm</h4>
-              <p class="text-xs text-stone-400 leading-relaxed" data-i18n="tour_s3_d">Öz rəqəmsal laboratoriyamız sayəsində vinirlər və zirkon qapaqlar rekord qısa müddətdə hazırlanır.</p>
-            </div>
-            <div class="p-5 rounded-2xl bg-noir-900 border border-gold-500/20">
-              <span class="font-serif font-bold text-2xl text-gold-400">04</span>
-              <h4 class="font-bold text-ivory text-base mt-2 mb-1" data-i18n="tour_s4_t">Beynəlxalq Sertifikat & Zəmanət</h4>
-              <p class="text-xs text-stone-400 leading-relaxed" data-i18n="tour_s4_d">Bütün implant və keramika işlərinə rəsmi pasport və beynəlxalq zəmanət təqdim olunur.</p>
-            </div>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- DENTAL BLOG & EXPERT ARTICLES -->
-  <section id="blog" class="py-16 sm:py-24 bg-noir-900 border-b border-gold-500/15">
-    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-      <div class="flex flex-col md:flex-row md:items-end justify-between mb-12 gap-4">
-        <div>
-          <span class="text-xs font-bold uppercase tracking-[0.2em] text-gold-400 bg-noir-800 border border-gold-500/30 px-3.5 py-1.5 rounded-full" data-i18n="blog_eyebrow">
-            Stomatoloji Bloq
-          </span>
-          <h2 class="font-serif font-bold text-3xl sm:text-5xl text-ivory mt-4" data-i18n="blog_title">
-            Həkimlərimizdən Faydalı Məqalələr
-          </h2>
-        </div>
-        <p class="text-stone-400 text-sm max-w-md" data-i18n="blog_subtitle">
-          Vinirlər, implantasiya və diş sağlamlığı barədə pasiyentlərin ən çox verdiyi suallara elmi və sadə cavablar.
-        </p>
-      </div>
-
-      <div id="blog-grid" class="grid grid-cols-1 md:grid-cols-3 gap-7">
-        <!-- Rendered dynamically via JS -->
-      </div>
-    </div>
-  </section>
-
-  <!-- CONTACTS, DUAL WHATSAPP & MAP (İ. Qutqaşınlı 50) -->
-  <section id="contact" class="py-16 sm:py-24 bg-noir-950">
-    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-      <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-stretch">
-
-        <!-- Left Contact Info & Map -->
-        <div class="lg:col-span-6 flex flex-col justify-between space-y-6">
-          <div>
-            <span class="text-xs font-bold uppercase tracking-widest text-gold-400" data-i18n="cnt_eyebrow">Əlaqə və Ünvan</span>
-            <h2 class="font-serif font-bold text-3xl sm:text-4xl text-ivory mt-2 mb-3" data-i18n="cnt_title">
-              DENTISSIMO Klinikasını Ziyarət Edin
-            </h2>
-            <p class="text-stone-400 text-sm sm:text-base" data-i18n="cnt_sub">
-              Bakının mərkəzində rahat yerləşmə. İki aktiv WhatsApp xəttimiz vasitəsilə suallarınızı dərhal cavablandırırıq.
-            </p>
-          </div>
-
-          <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
-            <div class="bg-noir-850 border border-gold-500/20 p-4 rounded-2xl">
-              <div class="text-xs text-stone-400 mb-1" data-i18n="cnt_addr_l">Ünvanımız</div>
-              <div class="font-semibold text-sm text-ivory" data-i18n="top_address">Bakı ş., İsmayıl Qutqaşınlı küç. 50</div>
-            </div>
-
-            <div class="bg-noir-850 border border-gold-500/20 p-4 rounded-2xl">
-              <div class="text-xs text-stone-400 mb-1" data-i18n="cnt_hours_l">İş saatları</div>
-              <div class="font-semibold text-sm text-ivory" data-i18n="cnt_hours_v">B.e – Ş: 09:30 – 20:00</div>
-            </div>
-
-            <a href="https://wa.me/994557121216" target="_blank" rel="noopener" class="bg-noir-850 hover:bg-noir-800 border border-gold-500/25 p-4 rounded-2xl transition">
-              <div class="text-xs text-emerald-400 font-semibold mb-1">WhatsApp Xətt 1 (Qəbul)</div>
-              <div class="font-bold text-sm text-gold-300">+994 55 712 12 16</div>
-            </a>
-
-            <a href="https://wa.me/994505222251" target="_blank" rel="noopener" class="bg-noir-850 hover:bg-noir-800 border border-gold-500/25 p-4 rounded-2xl transition">
-              <div class="text-xs text-emerald-400 font-semibold mb-1">WhatsApp Xətt 2 (Medical Tourism)</div>
-              <div class="font-bold text-sm text-gold-300">+994 50 522 22 51</div>
-            </a>
-          </div>
-
-          <!-- Interactive Google Map Embed for Ismayil Gutgashinli 50, Baku -->
-          <div class="rounded-3xl overflow-hidden border border-gold-500/30 h-60 bg-noir-800 relative">
-            <iframe
-              title="Dentissimo Clinic Map - Ismayil Gutgashinli 50 Baku"
-              src="https://www.google.com/maps?q=Ismayil+Gutgashinli+50,+Baku&output=embed"
-              class="w-full h-full border-0 grayscale contrast-125 opacity-90"
-              loading="lazy"
-              referrerpolicy="no-referrer-when-downgrade">
-            </iframe>
-          </div>
-        </div>
-
-        <!-- Right Quick Appointment Form -->
-        <div class="lg:col-span-6">
-          <div class="bg-noir-850 border border-gold-500/30 rounded-3xl p-6 sm:p-9 shadow-noir h-full flex flex-col justify-center">
-            <h3 class="font-serif font-bold text-2xl sm:text-3xl text-ivory mb-2" data-i18n="form_title">
-              Onlayn Konsultasiya və Qəbul
-            </h3>
-            <p class="text-stone-400 text-sm mb-6" data-i18n="form_sub">
-              Məlumatlarınızı daxil edin, koordinatorumuz 10 dəqiqə ərzində sizinlə əlaqə saxlayacaq.
-            </p>
-
-            <form onsubmit="handleInlineSubmit(event)" class="space-y-4">
-              <div>
-                <label class="block text-xs font-bold uppercase tracking-wider text-gold-300 mb-1.5" data-i18n="f_name">Ad və Soyadınız</label>
-                <input type="text" id="in-name" required placeholder="Məs: Fərid Quliyev" class="w-full px-4 py-3 rounded-xl bg-noir-900 border border-gold-500/25 focus:border-gold-400 outline-none text-sm text-ivory" />
-              </div>
-
-              <div>
-                <label class="block text-xs font-bold uppercase tracking-wider text-gold-300 mb-1.5" data-i18n="f_phone">Telefon / WhatsApp</label>
-                <input type="tel" id="in-phone" required placeholder="+994 (55) 000-00-00" class="w-full px-4 py-3 rounded-xl bg-noir-900 border border-gold-500/25 focus:border-gold-400 outline-none text-sm text-ivory" />
-              </div>
-
-              <div>
-                <label class="block text-xs font-bold uppercase tracking-wider text-gold-300 mb-1.5" data-i18n="f_service">Xidmət istiqaməti</label>
-                <select id="in-service" class="w-full px-4 py-3 rounded-xl bg-noir-900 border border-gold-500/25 focus:border-gold-400 outline-none text-sm text-ivory"></select>
-              </div>
-
-              <button type="submit" class="w-full gold-btn font-bold py-4 rounded-xl shadow-gold transition transform active:scale-95 text-sm sm:text-base mt-2" data-i18n="f_submit">
-                Qəbula Yazılmaq
-              </button>
-            </form>
-
-            <div id="in-success" class="hidden mt-5 p-4 rounded-2xl bg-emerald-950/70 border border-emerald-500/40 text-emerald-200 text-xs sm:text-sm">
-              <div class="font-bold mb-1" data-i18n="ok_title">Sorğunuz qeydə alındı!</div>
-              <p class="mb-3 text-emerald-300/90" data-i18n="ok_desc">Birbaşa WhatsApp vasitəsilə də koordinatora yaza bilərsiniz:</p>
-              <a id="in-wa-btn" href="#" target="_blank" rel="noopener" class="inline-flex items-center gap-2 bg-emerald-600 hover:bg-emerald-500 text-white font-bold px-4 py-2 rounded-xl transition">
-                <span>WhatsApp (+994 55 712 12 16)</span> ↗
-              </a>
-            </div>
-          </div>
-        </div>
-
-      </div>
-
-      <!-- Footer -->
-      <div class="border-t border-gold-500/15 mt-14 pt-8 flex flex-col sm:flex-row justify-between items-center gap-4 text-xs text-stone-400">
-        <div class="flex items-center gap-2.5">
-          <span class="font-display font-bold gold-gradient-text">DENTISSIMO</span>
-          <span>© 2026 Stomatoloji Klinika. <span data-i18n="rights">Bütün hüquqlar qorunur.</span></span>
-        </div>
-        <div class="flex items-center gap-5">
-          <a href="https://instagram.com/dentissimo_klinika" target="_blank" rel="noopener" class="hover:text-gold-400 transition">Instagram: @dentissimo_klinika</a>
-          <span>İ. Qutqaşınlı 50, Bakı</span>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- MOBILE STICKY QUICK-ACTION BAR -->
-  <div class="fixed bottom-0 left-0 right-0 z-40 md:hidden bg-noir-950/95 backdrop-blur-md border-t border-gold-500/25 px-3 py-2.5">
-    <div class="grid grid-cols-3 gap-2">
-      <a href="tel:+994557121216" class="flex flex-col items-center justify-center py-1.5 rounded-xl bg-noir-800 text-ivory font-semibold text-xs border border-gold-500/20">
-        <span class="text-gold-400">📞</span>
-        <span data-i18n="m_call">Zəng et</span>
-      </a>
-      <a href="https://wa.me/994557121216" target="_blank" rel="noopener" class="flex flex-col items-center justify-center py-1.5 rounded-xl bg-emerald-950/80 text-emerald-300 border border-emerald-500/30 font-semibold text-xs">
-        <span>💬</span>
-        <span>WhatsApp</span>
-      </a>
-      <button type="button" onclick="openBookingModal()" class="flex flex-col items-center justify-center py-1.5 rounded-xl gold-btn font-bold text-xs">
-        <span>📅</span>
-        <span data-i18n="btn_book">Qəbula yazıl</span>
-      </button>
-    </div>
-  </div>
-
-  <!-- MODAL 1: APPOINTMENT BOOKING MODAL -->
-  <div id="booking-modal" class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-black/80 backdrop-blur-sm">
-    <div class="bg-noir-850 border border-gold-500/35 rounded-3xl max-w-lg w-full p-6 sm:p-8 shadow-noir relative max-h-[92vh] overflow-y-auto text-ivory">
-      <button type="button" onclick="closeBookingModal()" class="absolute top-5 right-5 w-9 h-9 rounded-full bg-noir-800 hover:bg-noir-700 text-gold-300 flex items-center justify-center transition">✕</button>
-
-      <div id="m-form-box">
-        <span class="text-xs font-bold uppercase tracking-widest text-gold-400">DENTISSIMO VIP</span>
-        <h3 class="font-serif font-bold text-2xl sm:text-3xl text-ivory mt-1 mb-1" data-i18n="m_title">Onlayn Qəbula Yazıl</h3>
-        <p class="text-stone-400 text-xs sm:text-sm mb-5" data-i18n="m_sub">Həkim və xidməti seçin, vaxtınızı rezerv edək.</p>
-
-        <form onsubmit="handleModalSubmit(event)" class="space-y-4">
-          <div class="grid grid-cols-1 sm:grid-cols-2 gap-3.5">
-            <div>
-              <label class="block text-xs font-bold text-gold-300 mb-1" data-i18n="f_service">Xidmət</label>
-              <select id="m-service" class="w-full px-3.5 py-2.5 rounded-xl bg-noir-900 border border-gold-500/25 text-sm text-ivory"></select>
-            </div>
-            <div>
-              <label class="block text-xs font-bold text-gold-300 mb-1" data-i18n="f_doctor">Həkim</label>
-              <select id="m-doctor" class="w-full px-3.5 py-2.5 rounded-xl bg-noir-900 border border-gold-500/25 text-sm text-ivory"></select>
-            </div>
-          </div>
-
-          <div class="grid grid-cols-1 sm:grid-cols-2 gap-3.5">
-            <div>
-              <label class="block text-xs font-bold text-gold-300 mb-1" data-i18n="f_date">Tarix</label>
-              <input type="date" id="m-date" required class="w-full px-3.5 py-2.5 rounded-xl bg-noir-900 border border-gold-500/25 text-sm text-ivory" />
-            </div>
-            <div>
-              <label class="block text-xs font-bold text-gold-300 mb-1" data-i18n="f_time">Saat</label>
-              <select id="m-time" class="w-full px-3.5 py-2.5 rounded-xl bg-noir-900 border border-gold-500/25 text-sm text-ivory">
-                <option value="10:30">10:30 – 11:30</option>
-                <option value="13:00">13:00 – 14:00</option>
-                <option value="15:30">15:30 – 16:30</option>
-                <option value="18:00">18:00 – 19:00</option>
-              </select>
-            </div>
-          </div>
-
-          <div>
-            <label class="block text-xs font-bold text-gold-300 mb-1" data-i18n="f_name">Ad və Soyadınız</label>
-            <input type="text" id="m-name" required placeholder="Məs: Nərgiz Əliyeva" class="w-full px-3.5 py-2.5 rounded-xl bg-noir-900 border border-gold-500/25 text-sm text-ivory" />
-          </div>
-
-          <div>
-            <label class="block text-xs font-bold text-gold-300 mb-1" data-i18n="f_phone">Telefon / WhatsApp</label>
-            <input type="tel" id="m-phone" required placeholder="+994 (55) 000-00-00" class="w-full px-3.5 py-2.5 rounded-xl bg-noir-900 border border-gold-500/25 text-sm text-ivory" />
-          </div>
-
-          <button type="submit" class="w-full gold-btn font-bold py-3.5 rounded-xl shadow-gold text-sm sm:text-base mt-2" data-i18n="f_submit">
-            Qəbula Yazılmaq
-          </button>
-        </form>
-      </div>
-
-      <div id="m-ok-box" class="hidden text-center py-4">
-        <div class="w-14 h-14 rounded-full bg-gold-500/20 border border-gold-400 text-gold-300 flex items-center justify-center mx-auto mb-3 text-2xl">✓</div>
-        <h3 class="font-serif font-bold text-2xl text-ivory mb-2" data-i18n="ok_title">Sorğunuz qeydə alındı!</h3>
-        <div id="m-summary" class="bg-noir-900 border border-gold-500/20 rounded-2xl p-4 text-left text-xs space-y-1.5 mb-5 text-stone-300"></div>
-        <div class="flex flex-col sm:flex-row gap-3">
-          <a id="m-wa-link" href="#" target="_blank" rel="noopener" class="flex-1 bg-emerald-600 hover:bg-emerald-500 text-white font-bold py-3 px-4 rounded-xl text-sm transition">
-            WhatsApp (+994 55 712 12 16) ↗
-          </a>
-          <button type="button" onclick="closeBookingModal()" class="px-5 py-3 rounded-xl border border-gold-500/30 text-stone-300 hover:text-white text-sm" data-i18n="btn_close">
-            Bağla
-          </button>
-        </div>
-      </div>
-    </div>
-  </div>
-
-  <!-- MODAL 2: VIDEO REEL PLAYER MODAL -->
-  <div id="video-modal" class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-black/85 backdrop-blur-md">
-    <div class="bg-noir-900 border border-gold-500/40 rounded-3xl max-w-md w-full overflow-hidden shadow-noir relative">
-      <button type="button" onclick="closeVideoModal()" class="absolute top-4 right-4 z-30 w-9 h-9 rounded-full bg-black/70 text-white hover:bg-gold-500 hover:text-noir-950 flex items-center justify-center transition">✕</button>
-
-      <!-- Vertical Reel Visual Stage -->
-      <div class="relative h-[440px] bg-black overflow-hidden">
-        <img id="vm-img" src="" alt="Patient Case Video" class="w-full h-full object-cover animate-reel opacity-90" />
-        <div class="absolute inset-0 bg-gradient-to-t from-noir-950 via-transparent to-black/50"></div>
-
-        <!-- Simulated Live Reel Progress Bar -->
-        <div class="absolute top-3 left-4 right-14 flex gap-1.5">
-          <div class="h-1 flex-1 bg-white/30 rounded-full overflow-hidden">
-            <div id="vm-progress" class="h-full bg-gold-400 w-1/2 transition-all duration-500"></div>
-          </div>
-        </div>
-
-        <!-- Patient Subtitle Overlay -->
-        <div class="absolute bottom-5 left-5 right-5 space-y-2">
-          <span id="vm-tag" class="inline-block text-[11px] font-bold uppercase tracking-wider bg-gold-500 text-noir-950 px-2.5 py-0.5 rounded-md"></span>
-          <h4 id="vm-title" class="font-serif font-bold text-2xl text-white"></h4>
-          <p id="vm-quote" class="text-xs text-stone-200 italic bg-black/55 p-3 rounded-xl border border-white/10 backdrop-blur-sm"></p>
-        </div>
-      </div>
-
-      <div class="p-4 bg-noir-850 flex items-center justify-between gap-3">
-        <div class="text-xs text-stone-400" id="vm-doctor"></div>
-        <button type="button" onclick="closeVideoModal(); openBookingModal();" class="gold-btn text-xs font-bold px-4 py-2.5 rounded-xl">
-          <span data-i18n="btn_book">Qəbula yazıl</span>
-        </button>
-      </div>
-    </div>
-  </div>
-
-  <!-- MODAL 3: BLOG ARTICLE READER MODAL -->
-  <div id="blog-modal" class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-black/80 backdrop-blur-sm">
-    <div class="bg-noir-850 border border-gold-500/35 rounded-3xl max-w-2xl w-full overflow-hidden shadow-noir relative max-h-[90vh] flex flex-col">
-      <button type="button" onclick="closeBlogModal()" class="absolute top-4 right-4 z-20 w-9 h-9 rounded-full bg-noir-950/80 text-gold-300 hover:bg-gold-500 hover:text-noir-950 flex items-center justify-center transition">✕</button>
-
-      <div class="h-56 sm:h-64 w-full relative shrink-0">
-        <img id="bm-img" src="" alt="Article Cover" class="w-full h-full object-cover" />
-        <div class="absolute inset-0 bg-gradient-to-t from-noir-850 via-transparent to-black/30"></div>
-      </div>
-
-      <div class="p-6 sm:p-8 overflow-y-auto space-y-4">
-        <div class="flex items-center gap-3 text-xs text-gold-400 font-semibold">
-          <span id="bm-cat" class="uppercase tracking-wider"></span>
-          <span>•</span>
-          <span id="bm-read"></span>
-        </div>
-        <h3 id="bm-title" class="font-serif font-bold text-2xl sm:text-3xl text-ivory leading-snug"></h3>
-        <div id="bm-body" class="text-stone-300 text-sm sm:text-base leading-relaxed space-y-3"></div>
-
-        <div class="pt-4 border-t border-gold-500/20 flex items-center justify-between gap-4">
-          <span id="bm-author" class="text-xs text-stone-400"></span>
-          <button type="button" onclick="closeBlogModal(); openBookingModal();" class="gold-btn text-xs sm:text-sm font-bold px-5 py-2.5 rounded-xl">
-            <span data-i18n="btn_book">Qəbula yazıl</span>
-          </button>
-        </div>
-      </div>
-    </div>
-  </div>
-
-  <!-- JAVASCRIPT: DATA, MULTILINGUAL ENGINE & INTERACTIVITY -->
-  <script>
-    const WA_PRIMARY = "994557121216";
-    let lang = 'az';
-    let activeCat = 'all';
-    let activeBACase = 0;
-
+            </svg></div><div><span class="word">DENTISSIMO</span><span class="sub" data-i18n="logo_sub"></span></div></a>
+<nav class="links"><a href="#services" data-i18n="nav_services"></a><a href="#results" data-i18n="nav_results"></a><a href="#doctors" data-i18n="nav_doctors"></a><a href="#tourism" data-i18n="nav_tourism"></a><a href="#blog" data-i18n="nav_blog"></a><a href="#contact" data-i18n="nav_contact"></a></nav><div class="tools"><div class="langs"><button type="button" data-l="az" onclick="setLanguage('az')">AZ</button><button type="button" data-l="ru" onclick="setLanguage('ru')">RU</button><button type="button" data-l="en" onclick="setLanguage('en')">EN</button></div><button type="button" class="btn gold sm" onclick="openBooking()" data-i18n="btn_book"></button><button class="burger" aria-label="Menu" onclick="document.getElementById('mobile-menu').classList.toggle('open')">☰</button></div></div>
+<nav id="mobile-menu" onclick="this.classList.remove('open')"><a href="#services" data-i18n="nav_services"></a><a href="#results" data-i18n="nav_results"></a><a href="#doctors" data-i18n="nav_doctors"></a><a href="#tourism" data-i18n="nav_tourism"></a><a href="#blog" data-i18n="nav_blog"></a><a href="#contact" data-i18n="nav_contact"></a></nav></header>
+<main>
+<section class="hero"><div class="wrap cols"><div><p class="eyebrow" data-i18n="hero_badge"></p><h1 data-i18n="hero_title"></h1><p class="muted" data-i18n="hero_subtitle"></p><div class="actions"><button type="button" class="btn " onclick="openBooking()" data-i18n="btn_book"></button><a class="btn line" href="https://wa.me/994557121216" target="_blank" rel="noopener">WhatsApp: +994 55 712 12 16</a></div></div>
+<div class="photo"><img src="https://images.unsplash.com/photo-1629909613654-28e377c37b09?auto=format&fit=crop&w=900&q=80" alt="DENTISSIMO"></div></div></section>
+<div class="wrap stats"><div><b>12+</b><span data-i18n="stat_1"></span></div><div><b>8,500+</b><span data-i18n="stat_2"></span></div><div><b>18+</b><span data-i18n="stat_3"></span></div></div>
+<section class="sec" id="services"><div class="wrap"><div class="head"><div><p class="eyebrow" data-i18n="srv_eyebrow"></p><h2 data-i18n="srv_title"></h2></div><p class="muted" data-i18n="srv_subtitle"></p></div><div class="tabs" id="tabs"></div><div id="services-list"></div></div></section>
+<section class="sec soft" id="results"><div class="wrap"><div class="head"><div><p class="eyebrow" data-i18n="res_eyebrow"></p><h2 data-i18n="res_title"></h2></div><p class="muted" data-i18n="res_subtitle"></p></div><div class="cols"><div class="cases" id="cases"></div><div><div id="ba"><img id="ba-a" alt=""><img id="ba-b" alt=""><div id="ba-h"></div><span class="tag" style="left:12px" data-i18n="ba_before_tag"></span><span class="tag" style="right:12px" data-i18n="ba_after_tag"></span></div><input type="range" id="ba-range" min="0" max="100" value="50" aria-label="Before / After"><p class="note" id="ba-note"></p><p class="note" data-i18n="demo_note"></p></div></div>
+<h3 class="subh" data-i18n="video_title"></h3><div class="grid g3" id="videos"></div></div></section>
+<section class="sec" id="doctors"><div class="wrap"><div class="head"><div><p class="eyebrow" data-i18n="doc_eyebrow"></p><h2 data-i18n="doc_title"></h2></div><p class="muted" data-i18n="doc_subtitle"></p></div><div class="grid g4" id="doctors-grid"></div></div></section>
+<section class="sec dark" id="tourism"><div class="wrap"><div class="head"><div><p class="eyebrow" data-i18n="tour_eyebrow"></p><h2 data-i18n="tour_title"></h2></div><p class="muted" data-i18n="tour_desc"></p></div><div class="steps"><div><b>01</b><h3 data-i18n="tour_s1_t"></h3><p data-i18n="tour_s1_d"></p></div><div><b>02</b><h3 data-i18n="tour_s2_t"></h3><p data-i18n="tour_s2_d"></p></div><div><b>03</b><h3 data-i18n="tour_s3_t"></h3><p data-i18n="tour_s3_d"></p></div><div><b>04</b><h3 data-i18n="tour_s4_t"></h3><p data-i18n="tour_s4_d"></p></div></div><a class="btn gold" href="https://wa.me/994505222251" target="_blank" rel="noopener" data-i18n="tour_btn"></a></div></section>
+<section class="sec" id="blog"><div class="wrap"><div class="head"><div><p class="eyebrow" data-i18n="blog_eyebrow"></p><h2 data-i18n="blog_title"></h2></div><p class="muted" data-i18n="blog_subtitle"></p></div><div class="grid g3" id="blog-grid"></div></div></section>
+<section class="sec soft" id="contact"><div class="wrap contact"><div><p class="eyebrow" data-i18n="cnt_eyebrow"></p><h2 data-i18n="cnt_title"></h2>
+<div class="info"><div><small data-i18n="cnt_addr_l"></small><span data-i18n="top_address"></span></div><div><small data-i18n="cnt_hours_l"></small><span data-i18n="hours_s"></span><br>09:30 – 20:00</div><a href="https://wa.me/994557121216" target="_blank" rel="noopener"><small data-i18n="line1"></small>+994 55 712 12 16</a><a href="https://wa.me/994505222251" target="_blank" rel="noopener"><small data-i18n="line2"></small>+994 50 522 22 51</a></div>
+<iframe title="Map" loading="lazy" src="https://www.google.com/maps?q=Ismayil+Gutgashinli+50,+Baku&output=embed"></iframe></div><div class="panel"><h2 data-i18n="form_title"></h2><p class="muted" data-i18n="form_sub"></p><form onsubmit="send(event,'in')"><label><span data-i18n="f_name"></span><input id="in-name" required autocomplete="name"></label><label><span data-i18n="f_phone"></span><input id="in-phone" type="tel" required autocomplete="tel" placeholder="+994 __ ___ __ __"></label><label><span data-i18n="f_service"></span><select id="in-service"></select></label><button class="btn full" data-i18n="f_submit"></button></form><div class="ok" id="in-ok" hidden><b data-i18n="ok_title"></b><span data-i18n="ok_desc"></span><a class="btn gold" id="in-wa" target="_blank" rel="noopener" data-i18n="wa_send"></a></div></div></div></section>
+</main>
+<footer><div class="wrap foot"><a href="#" class="brand"><div class="emblem"><svg class="emblem-svg" viewBox="0 0 64 64" fill="none">
+              <defs>
+                <linearGradient id="dentGold2" x1="10" y1="8" x2="54" y2="56" gradientUnits="userSpaceOnUse">
+                  <stop offset="0%" stop-color="#F5E4A8"/>
+                  <stop offset="50%" stop-color="#D4AF37"/>
+                  <stop offset="100%" stop-color="#9A7418"/>
+                </linearGradient>
+              </defs>
+              <!-- Stylized Tooth Outline -->
+              <path d="M21 13C15.5 13 12 17.5 12 23C12 29.5 15 35.5 16.5 43C17.5 48 19.5 52 22.5 52C25.5 52 27 46 29 41C30.2 38 31.2 37 32 37C32.8 37 33.8 38 35 41C37 46 38.5 52 41.5 52C44.5 52 46.5 48 47.5 43C49 35.5 52 29.5 52 23C52 17.5 48.5 13 43 13C39 13 36 15 33.5 16.2C32.5 16.7 31.5 16.7 30.5 16.2C28 15 25 13 21 13Z" stroke="url(#dentGold2)" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+              <!-- Integrated Calligraphic 'A' Monogram Inside Tooth -->
+              <path d="M32 20L24 38M32 20L40 38M25 32.5C29 31 35 30 41 31.5" stroke="url(#dentGold2)" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg></div><div><span class="word">DENTISSIMO</span><span class="sub" data-i18n="logo_sub"></span></div></a><a href="https://instagram.com/dentissimo_klinika" target="_blank" rel="noopener">Instagram: @dentissimo_klinika</a><span>© 2026 DENTISSIMO. <span data-i18n="rights"></span></span></div></footer>
+<div class="mbar"><a class="btn line" href="tel:+994557121216" data-i18n="m_call"></a><a class="btn line" href="https://wa.me/994557121216">WhatsApp</a><button type="button" class="btn " onclick="openBooking()" data-i18n="btn_book"></button></div>
+<dialog id="booking"><button class="x" aria-label="Close" onclick="this.closest('dialog').close()">✕</button><h2 data-i18n="m_title"></h2><p class="muted" data-i18n="m_sub"></p><form onsubmit="send(event,'m')"><label><span data-i18n="f_name"></span><input id="m-name" required autocomplete="name"></label><label><span data-i18n="f_phone"></span><input id="m-phone" type="tel" required autocomplete="tel" placeholder="+994 __ ___ __ __"></label><label><span data-i18n="f_service"></span><select id="m-service"></select></label><label><span data-i18n="f_doctor"></span><select id="m-doctor"></select></label><div class="two"><label><span data-i18n="f_date"></span><input type="date" id="m-date" required></label><label><span data-i18n="f_time"></span><select id="m-time"><option>10:30 – 11:30</option><option>13:00 – 14:00</option><option>15:30 – 16:30</option><option>18:00 – 19:00</option></select></label></div><button class="btn full" data-i18n="f_submit"></button></form><div class="ok" id="m-ok" hidden><b data-i18n="ok_title"></b><span data-i18n="ok_desc"></span><a class="btn gold" id="m-wa" target="_blank" rel="noopener" data-i18n="wa_send"></a></div></dialog>
+<dialog id="reader"><button class="x" aria-label="Close" onclick="this.closest('dialog').close()">✕</button><p class="eyebrow" id="bm-cat"></p><h2 id="bm-title"></h2><div class="pic"><img id="bm-img" alt=""></div><div id="bm-body"></div><p class="note" id="bm-author"></p></dialog>
+<script>
+let lang='az',cat='all',ba=0;
     const i18n = {
       az: {
         top_address: "Bakı ş., İsmayıl Qutqaşınlı küç. 50",
@@ -1068,36 +381,24 @@
         img: "https://images.unsplash.com/photo-1594824476967-48c8b964273f?auto=format&fit=crop&w=700&q=80",
         duration: "0:48",
         tag: { az: "E-max Vinirlər", ru: "Виниры E-max", en: "E-max Veneers" },
-        title: { az: "Səbinə xanımın yeni təbəssümü", ru: "Новая улыбка Сабины", en: "Sabina's Smile Makeover" },
-        quote: {
-          az: "“Almaniyadan gəldim, 6 gün ərzində 16 vinir hazır oldu. Nəticə gözlədiyimdən də təbii alındı!”",
-          ru: "«Прилетела из Германии, за 6 дней сделали 16 виниров. Результат превзошел все ожидания!»",
-          en: "“Flew in from Germany—16 veneers completed in 6 days. Even more natural than I dreamed!”"
-        },
+        title: {"az": "E-max vinirlər", "ru": "Виниры E-max", "en": "E-max veneers"},
+        quote: {"az": "Pasiyentin razılığı ilə real video rəy bura əlavə ediləcək.", "ru": "Здесь будет настоящий видео-отзыв, опубликованный с согласия пациента.", "en": "A real video review, published with patient consent, goes here."},
         doctor: "Dr. Rəşad Məmmədov"
       },
       {
         img: "https://images.unsplash.com/photo-1537368910025-700350fe46c7?auto=format&fit=crop&w=700&q=80",
         duration: "1:12",
         tag: { az: "İmplantasiya", ru: "Имплантация", en: "Implants" },
-        title: { az: "Ağrısız 3D İmplantasiya prosesi", ru: "Безболезненная 3D-имплантация", en: "Painless 3D Implant Journey" },
-        quote: {
-          az: "“Heç bir ağrı və şişkinlik olmadı. Cəmi 30 dəqiqəyə 3 implant yerləşdirildi.”",
-          ru: "«Никакой боли и отеков. Всего за 30 минут установили 3 импланта по 3D-шаблону.»",
-          en: "“Zero pain or swelling. 3 implants placed in just 30 minutes using a 3D guide.”"
-        },
+        title: {"az": "3D implantasiya", "ru": "3D-имплантация", "en": "3D implantation"},
+        quote: {"az": "Pasiyentin razılığı ilə real video rəy bura əlavə ediləcək.", "ru": "Здесь будет настоящий видео-отзыв, опубликованный с согласия пациента.", "en": "A real video review, published with patient consent, goes here."},
         doctor: "Dr. Tural Əliyev"
       },
       {
         img: "https://images.unsplash.com/photo-1580489944761-15a19d654956?auto=format&fit=crop&w=700&q=80",
         duration: "0:35",
         tag: { az: "Medical Tourism", ru: "Мед. туризм", en: "Medical Tourism" },
-        title: { az: "Dubaydan Bakıya VIP Təbəssüm Turu", ru: "VIP-тур за улыбкой из Дубая в Баку", en: "VIP Smile Trip from Dubai to Baku" },
-        quote: {
-          az: "“Hava limanından qarşılanmadan son günə qədər hər şey yüksək səviyyədə təşkil olunmuşdu.”",
-          ru: "«От встречи в аэропорту до финального осмотра — сервис на уровне 5 звезд.»",
-          en: "“From airport pickup to the final checkup, everything was organized at a 5-star level.”"
-        },
+        title: {"az": "Xaricdən gələn pasiyent", "ru": "Пациент из-за рубежа", "en": "International patient"},
+        quote: {"az": "Pasiyentin razılığı ilə real video rəy bura əlavə ediləcək.", "ru": "Здесь будет настоящий видео-отзыв, опубликованный с согласия пациента.", "en": "A real video review, published with patient consent, goes here."},
         doctor: "DENTISSIMO VIP Team"
       }
     ];
@@ -1318,371 +619,46 @@
       }
     ];
 
-    // Switch Language
-    function setLanguage(newLang) {
-      lang = newLang;
-      document.documentElement.lang = lang;
 
-      document.querySelectorAll('.lang-btn').forEach(btn => {
-        if (btn.dataset.langBtn === lang) {
-          btn.classList.add('bg-gold-500', 'text-noir-950');
-          btn.classList.remove('text-stone-400');
-        } else {
-          btn.classList.remove('bg-gold-500', 'text-noir-950');
-          btn.classList.add('text-stone-400');
-        }
-      });
-
-      document.querySelectorAll('[data-i18n]').forEach(el => {
-        const key = el.getAttribute('data-i18n');
-        if (i18n[lang] && i18n[lang][key]) {
-          el.textContent = i18n[lang][key];
-        }
-      });
-
-      selectBACase(activeBACase);
-      renderVideoReels();
-      renderDoctors();
-      renderServiceTabs();
-      renderServices();
-      renderBlog();
-      populateSelects();
-    }
-
-    // Before/After Case Switcher
-    function selectBACase(idx) {
-      activeBACase = idx;
-      const item = baCases[idx];
-      document.getElementById('ba-before-img').src = item.img;
-      document.getElementById('ba-after-img').src = item.img;
-      document.getElementById('ba-before-note').textContent = item.beforeNote[lang];
-      document.getElementById('ba-after-note').textContent = item.afterNote[lang];
-
-      document.querySelectorAll('.ba-case-btn').forEach((btn, i) => {
-        if (i === idx) {
-          btn.classList.add('border-2', 'border-gold-500', 'bg-noir-800');
-          btn.classList.remove('border', 'border-gold-500/20', 'bg-noir-900');
-        } else {
-          btn.classList.remove('border-2', 'border-gold-500', 'bg-noir-800');
-          btn.classList.add('border', 'border-gold-500/20', 'bg-noir-900');
-        }
-      });
-    }
-
-    // Before/After Draggable Slider
-    function initBASlider() {
-      const container = document.getElementById('ba-container');
-      const beforeLayer = document.getElementById('ba-before-layer');
-      const handle = document.getElementById('ba-handle');
-      let dragging = false;
-
-      const move = (clientX) => {
-        const rect = container.getBoundingClientRect();
-        let pct = ((clientX - rect.left) / rect.width) * 100;
-        pct = Math.max(5, Math.min(95, pct));
-        beforeLayer.style.clipPath = `inset(0 ${100 - pct}% 0 0)`;
-        handle.style.left = `${pct}%`;
-      };
-
-      container.addEventListener('mousedown', (e) => { dragging = true; move(e.clientX); });
-      window.addEventListener('mouseup', () => { dragging = false; });
-      window.addEventListener('mousemove', (e) => { if (dragging) move(e.clientX); });
-
-      container.addEventListener('touchstart', (e) => { dragging = true; move(e.touches[0].clientX); }, { passive: true });
-      window.addEventListener('touchend', () => { dragging = false; });
-      container.addEventListener('touchmove', (e) => { if (dragging) move(e.touches[0].clientX); }, { passive: true });
-    }
-
-    // Render Video Reels Cards
-    function renderVideoReels() {
-      const grid = document.getElementById('video-reels-grid');
-      grid.innerHTML = videoReels.map((v, i) => `
-        <div onclick="openVideoModal(${i})" class="group relative h-[390px] rounded-3xl overflow-hidden border border-gold-500/25 hover:border-gold-400 cursor-pointer shadow-noir bg-noir-800">
-          <img src="${v.img}" onerror="this.src='https://placehold.co/600x800/18130E/D4AF37?text=VIDEO+REEL'" alt="${v.title[lang]}" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500 opacity-85" />
-          <div class="absolute inset-0 bg-gradient-to-t from-noir-950 via-noir-950/30 to-black/25"></div>
-
-          <!-- Top Duration Pill -->
-          <div class="absolute top-4 left-4 right-4 flex justify-between items-center">
-            <span class="text-[11px] font-bold uppercase tracking-wider bg-noir-950/80 text-gold-300 border border-gold-500/30 px-3 py-1 rounded-full backdrop-blur-md">
-              ${v.tag[lang]}
-            </span>
-            <span class="text-xs font-semibold bg-black/70 text-white px-2.5 py-1 rounded-lg">
-              ▶ ${v.duration}
-            </span>
-          </div>
-
-          <!-- Center Play Button -->
-          <div class="absolute inset-0 flex items-center justify-center">
-            <div class="relative pulse-ring w-14 h-14 rounded-full gold-btn flex items-center justify-center shadow-gold group-hover:scale-110 transition-transform">
-              <svg class="w-6 h-6 ml-0.5" fill="currentColor" viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg>
-            </div>
-          </div>
-
-          <!-- Bottom Caption -->
-          <div class="absolute bottom-4 left-4 right-4">
-            <h4 class="font-serif font-bold text-xl text-ivory leading-snug mb-1">${v.title[lang]}</h4>
-            <p class="text-xs text-stone-300 line-clamp-2 mb-2">${v.quote[lang]}</p>
-            <span class="text-[11px] text-gold-400 font-semibold">${v.doctor}</span>
-          </div>
-        </div>
-      `).join('');
-    }
-
-    function openVideoModal(idx) {
-      const v = videoReels[idx];
-      document.getElementById('vm-img').src = v.img;
-      document.getElementById('vm-tag').textContent = v.tag[lang];
-      document.getElementById('vm-title').textContent = v.title[lang];
-      document.getElementById('vm-quote').textContent = v.quote[lang];
-      document.getElementById('vm-doctor').textContent = `Specialist: ${v.doctor}`;
-
-      const modal = document.getElementById('video-modal');
-      modal.classList.remove('hidden');
-      modal.classList.add('flex');
-      document.body.style.overflow = 'hidden';
-    }
-
-    function closeVideoModal() {
-      const modal = document.getElementById('video-modal');
-      modal.classList.add('hidden');
-      modal.classList.remove('flex');
-      document.body.style.overflow = '';
-    }
-
-    // Render Doctors with Portraits
-    function renderDoctors() {
-      const grid = document.getElementById('doctors-grid');
-      grid.innerHTML = doctors.map((doc, idx) => `
-        <div class="bg-noir-850 rounded-3xl overflow-hidden border border-gold-500/20 hover:border-gold-400 transition group flex flex-col justify-between shadow-noir">
-          <div>
-            <div class="relative h-72 overflow-hidden bg-noir-800">
-              <img
-                src="${doc.photo}"
-                onerror="this.src='https://placehold.co/600x750/211A14/D4AF37?text=${encodeURIComponent(doc.name[lang])}'"
-                alt="${doc.name[lang]}"
-                class="w-full h-full object-cover object-top group-hover:scale-105 transition-transform duration-500"
-              />
-              <div class="absolute inset-0 bg-gradient-to-t from-noir-850 via-transparent to-transparent"></div>
-              <span class="absolute bottom-3 left-4 text-[11px] font-bold bg-noir-950/85 text-gold-300 border border-gold-500/35 px-3 py-1 rounded-full">
-                ★ ${doc.exp[lang]}
-              </span>
-            </div>
-
-            <div class="p-5">
-              <h3 class="font-serif font-bold text-xl text-ivory">${doc.name[lang]}</h3>
-              <p class="text-xs font-semibold text-gold-400 mt-1">${doc.role[lang]}</p>
-              <p class="text-[11px] text-stone-400 mt-2">${doc.cert}</p>
-            </div>
-          </div>
-
-          <div class="px-5 pb-5">
-            <button type="button" onclick="openBookingModal(null, ${idx})" class="w-full py-2.5 rounded-xl border border-gold-500/35 text-gold-300 hover:bg-gold-500 hover:text-noir-950 font-bold text-xs transition">
-              ${i18n[lang].btn_book}
-            </button>
-          </div>
-        </div>
-      `).join('');
-    }
-
-    // Render Service Filter Tabs & Cards
-    function renderServiceTabs() {
-      const tabs = document.getElementById('service-tabs');
-      tabs.innerHTML = categories.map(c => `
-        <button type="button" onclick="filterServices('${c.id}')"
-          class="px-4 py-2 rounded-xl text-xs sm:text-sm font-semibold transition ${
-            activeCat === c.id
-              ? 'gold-btn font-bold shadow-gold'
-              : 'bg-noir-850 text-stone-300 border border-gold-500/20 hover:border-gold-400'
-          }">
-          ${c[lang]}
-        </button>
-      `).join('');
-    }
-
-    function filterServices(cat) {
-      activeCat = cat;
-      renderServiceTabs();
-      renderServices();
-    }
-
-    function renderServices() {
-      const grid = document.getElementById('services-grid');
-      const list = activeCat === 'all' ? services : services.filter(s => s.cat === activeCat);
-      grid.innerHTML = list.map(s => `
-        <div class="bg-noir-850 rounded-3xl p-6 sm:p-7 border border-gold-500/20 hover:border-gold-400 transition flex flex-col justify-between">
-          <div>
-            <div class="flex items-center justify-between gap-2 mb-4">
-              <span class="text-xs font-bold text-gold-300 bg-noir-900 border border-gold-500/30 px-3 py-1 rounded-full">
-                ${s.price[lang]}
-              </span>
-              <span class="text-gold-400 text-sm">✦</span>
-            </div>
-            <h3 class="font-serif font-bold text-2xl text-ivory mb-2">${s.title[lang]}</h3>
-            <p class="text-stone-400 text-xs sm:text-sm leading-relaxed mb-6">${s.desc[lang]}</p>
-          </div>
-          <button type="button" onclick="openBookingModal('${s.id}')" class="w-full py-2.5 rounded-xl bg-noir-900 hover:bg-gold-500 text-gold-300 hover:text-noir-950 border border-gold-500/25 font-bold text-xs transition">
-            ${i18n[lang].btn_book} →
-          </button>
-        </div>
-      `).join('');
-    }
-
-    // Render Blog Section & Reader Modal
-    function renderBlog() {
-      const grid = document.getElementById('blog-grid');
-      grid.innerHTML = blogPosts.map((post, i) => `
-        <article onclick="openBlogModal(${i})" class="bg-noir-850 rounded-3xl overflow-hidden border border-gold-500/20 hover:border-gold-400 transition cursor-pointer group flex flex-col justify-between shadow-noir">
-          <div>
-            <div class="relative h-52 overflow-hidden bg-noir-800">
-              <img src="${post.img}" onerror="this.src='https://placehold.co/800x500/18130E/D4AF37?text=DENTISSIMO+BLOG'" alt="${post.title[lang]}" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" />
-              <span class="absolute top-3.5 left-3.5 text-[11px] font-bold uppercase tracking-wider bg-noir-950/85 text-gold-300 border border-gold-500/30 px-3 py-1 rounded-full">
-                ${post.cat[lang]}
-              </span>
-            </div>
-            <div class="p-6">
-              <div class="text-[11px] text-stone-400 mb-2">${post.readTime[lang]} • ${post.author}</div>
-              <h3 class="font-serif font-bold text-xl sm:text-2xl text-ivory group-hover:text-gold-300 transition leading-snug mb-2.5">
-                ${post.title[lang]}
-              </h3>
-              <p class="text-stone-400 text-xs sm:text-sm leading-relaxed">
-                ${post.excerpt[lang]}
-              </p>
-            </div>
-          </div>
-
-          <div class="px-6 pb-6">
-            <span class="inline-flex items-center gap-1.5 text-xs font-bold text-gold-400 group-hover:translate-x-1 transition-transform">
-              <span>${i18n[lang].read_more}</span> <span>→</span>
-            </span>
-          </div>
-        </article>
-      `).join('');
-    }
-
-    function openBlogModal(idx) {
-      const post = blogPosts[idx];
-      document.getElementById('bm-img').src = post.img;
-      document.getElementById('bm-cat').textContent = post.cat[lang];
-      document.getElementById('bm-read').textContent = post.readTime[lang];
-      document.getElementById('bm-title').textContent = post.title[lang];
-      document.getElementById('bm-author').textContent = post.author;
-      document.getElementById('bm-body').innerHTML = post.body[lang].map(p => `<p>${p}</p>`).join('');
-
-      const modal = document.getElementById('blog-modal');
-      modal.classList.remove('hidden');
-      modal.classList.add('flex');
-      document.body.style.overflow = 'hidden';
-    }
-
-    function closeBlogModal() {
-      const modal = document.getElementById('blog-modal');
-      modal.classList.add('hidden');
-      modal.classList.remove('flex');
-      document.body.style.overflow = '';
-    }
-
-    // Populate Form Selects
-    function populateSelects() {
-      const srvOpts = services.map(s => `<option value="${s.id}">${s.title[lang]} (${s.price[lang]})</option>`).join('');
-      document.getElementById('in-service').innerHTML = srvOpts;
-      document.getElementById('m-service').innerHTML = srvOpts;
-
-      const docOpts = `<option value="-1">${i18n[lang].any_doc}</option>` +
-        doctors.map((d, i) => `<option value="${i}">${d.name[lang]}</option>`).join('');
-      document.getElementById('m-doctor').innerHTML = docOpts;
-    }
-
-    // Booking Modal Controls
-    function openBookingModal(srvId = null, docIdx = null) {
-      document.getElementById('m-form-box').classList.remove('hidden');
-      document.getElementById('m-ok-box').classList.add('hidden');
-
-      if (srvId) document.getElementById('m-service').value = srvId;
-      if (docIdx !== null && docIdx !== undefined) document.getElementById('m-doctor').value = String(docIdx);
-
-      const dateEl = document.getElementById('m-date');
-      if (!dateEl.value) {
-        const d = new Date();
-        d.setDate(d.getDate() + 1);
-        dateEl.value = d.toISOString().split('T')[0];
-      }
-
-      const modal = document.getElementById('booking-modal');
-      modal.classList.remove('hidden');
-      modal.classList.add('flex');
-      document.body.style.overflow = 'hidden';
-    }
-
-    function closeBookingModal() {
-      const modal = document.getElementById('booking-modal');
-      modal.classList.add('hidden');
-      modal.classList.remove('flex');
-      document.body.style.overflow = '';
-    }
-
-    function handleModalSubmit(e) {
-      e.preventDefault();
-      const srv = document.getElementById('m-service');
-      const doc = document.getElementById('m-doctor');
-      const srvText = srv.options[srv.selectedIndex].text;
-      const docText = doc.options[doc.selectedIndex].text;
-      const dateVal = document.getElementById('m-date').value;
-      const timeVal = document.getElementById('m-time').value;
-      const nameVal = document.getElementById('m-name').value.trim();
-      const phoneVal = document.getElementById('m-phone').value.trim();
-
-      document.getElementById('m-summary').innerHTML = `
-        <div><strong>${i18n[lang].f_name}:</strong> ${nameVal}</div>
-        <div><strong>${i18n[lang].f_phone}:</strong> ${phoneVal}</div>
-        <div><strong>${i18n[lang].f_service}:</strong> ${srvText}</div>
-        <div><strong>${i18n[lang].f_doctor}:</strong> ${docText}</div>
-        <div><strong>${i18n[lang].f_date}:</strong> ${dateVal} (${timeVal})</div>
-      `;
-
-      const msg = encodeURIComponent(
-        `Salam Dentissimo! Saytdan qəbula yazılmaq istəyirəm:\n` +
-        `👤 Ad: ${nameVal}\n📞 Tel: ${phoneVal}\n🦷 Xidmət: ${srvText}\n👨‍⚕️ Həkim: ${docText}\n📅 Tarix: ${dateVal}, ${timeVal}`
-      );
-      document.getElementById('m-wa-link').href = `https://wa.me/${WA_PRIMARY}?text=${msg}`;
-
-      document.getElementById('m-form-box').classList.add('hidden');
-      document.getElementById('m-ok-box').classList.remove('hidden');
-    }
-
-    function handleInlineSubmit(e) {
-      e.preventDefault();
-      const nameVal = document.getElementById('in-name').value.trim();
-      const phoneVal = document.getElementById('in-phone').value.trim();
-      const srv = document.getElementById('in-service');
-      const srvText = srv.options[srv.selectedIndex].text;
-
-      const msg = encodeURIComponent(
-        `Salam Dentissimo! Saytdan sorğu:\n👤 Ad: ${nameVal}\n📞 Tel: ${phoneVal}\n🦷 Xidmət: ${srvText}`
-      );
-      document.getElementById('in-wa-btn').href = `https://wa.me/${WA_PRIMARY}?text=${msg}`;
-      document.getElementById('in-success').classList.remove('hidden');
-      e.target.reset();
-    }
-
-    function toggleMobileMenu() {
-      document.getElementById('mobile-menu').classList.toggle('hidden');
-    }
-
-    // Backdrop click close for all modals
-    ['booking-modal', 'video-modal', 'blog-modal'].forEach(id => {
-      document.getElementById(id).addEventListener('click', (e) => {
-        if (e.target.id === id) {
-          document.getElementById(id).classList.add('hidden');
-          document.getElementById(id).classList.remove('flex');
-          document.body.style.overflow = '';
-        }
-      });
-    });
-
-    window.addEventListener('DOMContentLoaded', () => {
-      setLanguage('az');
-      initBASlider();
-    });
-  </script>
-</body>
-</html>
+const extra={"az": {"nav_results": "Nəticələr", "hero_title": "Sağlam və təbii təbəssüm üçün dəqiq stomatologiya", "hero_subtitle": "Estetik stomatologiya, implantologiya və ortodontiya bir klinikada. Şəffaf qiymətlər, rəqəmsal planlama və xaricdən gələn pasiyentlər üçün tam müşayiət.", "res_eyebrow": "Nəticələr", "res_title": "Müalicədən əvvəl və sonra", "res_subtitle": "Slayderi sürüşdürərək nəticəni müqayisə edin.", "video_eyebrow": "Video rəylər", "video_title": "Pasiyent hekayələri", "doc_eyebrow": "Komanda", "doc_title": "Həkimlərimiz", "srv_eyebrow": "Xidmətlər", "srv_title": "Xidmətlər və qiymətlər", "srv_subtitle": "Başlanğıc qiymətlər. Yekun məbləğ müayinədən sonra müəyyən edilir.", "tour_eyebrow": "Tibbi turizm", "tour_title": "Xaricdən gələn pasiyentlər üçün", "blog_eyebrow": "Bloq", "blog_title": "Faydalı məqalələr", "cnt_title": "Bizimlə əlaqə", "form_title": "Qəbula yazılın", "form_sub": "Formanı doldurun və hazır mesajı WhatsApp ilə göndərin.", "ok_title": "Mesajınız hazırdır", "ok_desc": "Sorğunu tamamlamaq üçün WhatsApp-da göndərin:", "m_sub": "Həkimi, xidməti və vaxtı seçin.", "wa_send": "WhatsApp ilə göndər", "demo": "Nümunə", "demo_note": "Nümunə görüntülər. Real klinik fotolarla əvəz ediləcək.", "from_t": "Qiymət", "hours_s": "Bazar ertəsi – Şənbə", "sunday": "Bazar günü klinika bağlıdır. Başqa tarix seçin.", "line1": "WhatsApp · Qəbul", "line2": "WhatsApp · Tibbi turizm"}, "ru": {"nav_results": "Результаты", "hero_title": "Точная стоматология для здоровой и естественной улыбки", "hero_subtitle": "Эстетическая стоматология, имплантология и ортодонтия в одной клинике. Прозрачные цены, цифровое планирование и полное сопровождение пациентов из-за рубежа.", "res_eyebrow": "Результаты", "res_title": "До и после лечения", "res_subtitle": "Передвигайте ползунок, чтобы сравнить результат.", "video_eyebrow": "Видео-отзывы", "video_title": "Истории пациентов", "doc_eyebrow": "Команда", "doc_title": "Наши врачи", "srv_eyebrow": "Услуги", "srv_title": "Услуги и цены", "srv_subtitle": "Начальные цены. Итоговая стоимость определяется после осмотра.", "tour_eyebrow": "Медицинский туризм", "tour_title": "Пациентам из-за рубежа", "blog_eyebrow": "Блог", "blog_title": "Полезные статьи", "cnt_title": "Свяжитесь с нами", "form_title": "Запись на приём", "form_sub": "Заполните форму и отправьте готовое сообщение в WhatsApp.", "ok_title": "Сообщение готово", "ok_desc": "Чтобы завершить заявку, отправьте его в WhatsApp:", "m_sub": "Выберите врача, услугу и время.", "wa_send": "Отправить в WhatsApp", "demo": "Пример", "demo_note": "Демонстрационные изображения. Будут заменены реальными фото клиники.", "from_t": "Цена", "hours_s": "Понедельник – суббота", "sunday": "В воскресенье клиника закрыта. Выберите другую дату.", "line1": "WhatsApp · Запись", "line2": "WhatsApp · Мед. туризм"}, "en": {"nav_results": "Results", "hero_title": "Precise dentistry for a healthy, natural smile", "hero_subtitle": "Aesthetic dentistry, implantology and orthodontics in one clinic. Clear pricing, digital planning and full support for international patients.", "res_eyebrow": "Results", "res_title": "Before and after treatment", "res_subtitle": "Drag the slider to compare the result.", "video_eyebrow": "Video reviews", "video_title": "Patient stories", "doc_eyebrow": "Team", "doc_title": "Our doctors", "srv_eyebrow": "Services", "srv_title": "Services and prices", "srv_subtitle": "Starting prices. The final cost is set after an examination.", "tour_eyebrow": "Medical tourism", "tour_title": "For international patients", "blog_eyebrow": "Blog", "blog_title": "Helpful articles", "cnt_title": "Get in touch", "form_title": "Book a visit", "form_sub": "Fill in the form and send the prepared message on WhatsApp.", "ok_title": "Your message is ready", "ok_desc": "To complete the request, send it on WhatsApp:", "m_sub": "Choose a doctor, service and time.", "wa_send": "Send on WhatsApp", "demo": "Sample", "demo_note": "Sample images, to be replaced with real clinic photos.", "from_t": "Price", "hours_s": "Monday – Saturday", "sunday": "The clinic is closed on Sunday. Please choose another date.", "line1": "WhatsApp · Reception", "line2": "WhatsApp · Medical tourism"}};
+for(const l in extra)Object.assign(i18n[l],extra[l]);
+const $=id=>document.getElementById(id), T=k=>i18n[lang][k];
+const img=(s,a)=>`<img src="${s}" alt="${a}" loading="lazy" onerror="this.style.visibility='hidden'">`;
+function render(){
+ $('tabs').innerHTML=categories.map(c=>`<button type="button" class="${c.id===cat?'on':''}" onclick="cat='${c.id}';render()">${c[lang]}</button>`).join('');
+ $('services-list').innerHTML=services.filter(s=>cat==='all'||s.cat===cat).map(s=>`<div class="row"><div><h3>${s.title[lang]}</h3><p>${s.desc[lang]}</p></div><span class="price">${s.price[lang]}</span><button type="button" class="btn line sm" onclick="openBooking('${s.id}')">${T('btn_book')}</button></div>`).join('');
+ $('cases').innerHTML=baCases.map((c,i)=>`<button type="button" class="case ${i===ba?'on':''}" onclick="ba=${i};render()"><b>${T('ba_c'+i+'_title')}</b><span>${T('ba_c'+i+'_meta')}</span></button>`).join('');
+ const c=baCases[ba];for(const id of ['ba-a','ba-b'])if($(id).getAttribute('src')!==c.img)$(id).src=c.img;
+ $('ba-note').textContent=c.beforeNote[lang]+' → '+c.afterNote[lang];
+ $('videos').innerHTML=videoReels.map(v=>`<a class="card" href="https://instagram.com/dentissimo_klinika" target="_blank" rel="noopener"><div class="pic">${img(v.img,v.title[lang])}<span class="tag" style="left:12px">${T('demo')}</span><span class="play">▶</span></div><div class="body"><h3>${v.title[lang]}</h3><p>${v.quote[lang]}</p></div></a>`).join('');
+ $('doctors-grid').innerHTML=doctors.map((d,i)=>`<div class="card"><div class="pic">${img(d.photo,d.name[lang])}</div><div class="body"><h3>${d.name[lang]}</h3><p>${d.role[lang]}</p><small>${d.exp[lang]} · ${d.cert}</small><div class="push"><button type="button" class="btn line sm full" onclick="openBooking(null,${i})">${T('btn_book')}</button></div></div></div>`).join('');
+ $('blog-grid').innerHTML=blogPosts.map((p,i)=>`<button type="button" class="card" onclick="openPost(${i})"><div class="pic">${img(p.img,'')}</div><div class="body"><small>${p.cat[lang]} · ${p.readTime[lang]}</small><h3>${p.title[lang]}</h3><p>${p.excerpt[lang]}</p><b class="push">${T('read_more')} →</b></div></button>`).join('');
+}
+function selects(){
+ for(const id of ['in-service','m-service','m-doctor']){const el=$(id),v=el.value;
+  el.innerHTML=id==='m-doctor'?`<option value="-1">${T('any_doc')}</option>`+doctors.map((d,i)=>`<option value="${i}">${d.name[lang]}</option>`).join(''):services.map(s=>`<option value="${s.id}">${s.title[lang]}</option>`).join('');
+  if(v)el.value=v;}
+}
+function setLanguage(l){lang=l;document.documentElement.lang=l;
+ document.querySelectorAll('[data-i18n]').forEach(e=>e.textContent=T(e.dataset.i18n)||'');
+ document.querySelectorAll('[data-l]').forEach(b=>b.classList.toggle('on',b.dataset.l===l));
+ checkDate();render();selects();}
+function openBooking(s,d){if(s)$('m-service').value=s;if(d!=null)$('m-doctor').value=d;$('m-ok').hidden=true;$('booking').showModal();}
+function openPost(i){const p=blogPosts[i];$('bm-cat').textContent=p.cat[lang];$('bm-title').textContent=p.title[lang];$('bm-img').src=p.img;$('bm-body').innerHTML=p.body[lang].map(x=>`<p>${x}</p>`).join('');$('bm-author').textContent=p.author;$('reader').showModal();}
+function checkDate(){const e=$('m-date');e.setCustomValidity(e.value&&new Date(e.value+'T12:00').getDay()===0?T('sunday'):'');}
+function send(ev,p){ev.preventDefault();const sel=id=>$(id).options[$(id).selectedIndex].text;
+ let m=`DENTISSIMO\n${T('f_name')}: ${$(p+'-name').value.trim()}\n${T('f_phone')}: ${$(p+'-phone').value.trim()}\n${T('f_service')}: ${sel(p+'-service')}`;
+ if(p==='m')m+=`\n${T('f_doctor')}: ${sel('m-doctor')}\n${T('f_date')}: ${$('m-date').value}, ${$('m-time').value}`;
+ $(p+'-wa').href='https://wa.me/994557121216?text='+encodeURIComponent(m);$(p+'-ok').hidden=false;}
+document.querySelectorAll('form').forEach(f=>f.addEventListener('input',()=>f.nextElementSibling.hidden=true));
+const slide=v=>{v=Math.max(0,Math.min(100,v));$('ba-b').style.clipPath=`inset(0 ${100-v}% 0 0)`;$('ba-h').style.left=v+'%';$('ba-range').value=v;};
+const at=e=>{const r=$('ba').getBoundingClientRect();slide((e.clientX-r.left)/r.width*100)};
+$('ba').onpointerdown=e=>{$('ba').setPointerCapture(e.pointerId);at(e)};
+$('ba').onpointermove=e=>{if($('ba').hasPointerCapture(e.pointerId))at(e)};
+$('ba-range').oninput=e=>slide(+e.target.value);
+document.querySelectorAll('dialog').forEach(d=>d.onclick=e=>{if(e.target===d)d.close()});
+const n=new Date();n.setDate(n.getDate()+1);if(n.getDay()===0)n.setDate(n.getDate()+1);
+const iso=d=>new Date(d-d.getTimezoneOffset()*6e4).toISOString().slice(0,10);
+$('m-date').min=iso(new Date());$('m-date').value=iso(n);$('m-date').oninput=checkDate;
+setLanguage('az');
+</script></body></html>
